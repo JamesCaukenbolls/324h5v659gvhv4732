@@ -1,0 +1,160 @@
+name: Fusion1
+proxywallet: 0x0a854897a06d4999e5b2dde5693609f1428ffe9d
+link to profile: https://polymarket.com/profile/0x0a854897a06d4999e5b2dde5693609f1428ffe9d
+------------------------------
+name: willi
+proxywallet: 0xcb2952fd655813ad0f9ee893122c54298e1a975e
+link to profile: https://polymarket.com/profile/0xcb2952fd655813ad0f9ee893122c54298e1a975e
+------------------------------
+name: N/A
+proxywallet: 0x6452018b718265464dcf6d391db99f56ba899874
+link to profile: https://polymarket.com/profile/0x6452018b718265464dcf6d391db99f56ba899874
+------------------------------
+name: kentaa
+proxywallet: 0xe07a4a3c177f8e81f990ce5a843b5fba36146adb
+link to profile: https://polymarket.com/profile/0xe07a4a3c177f8e81f990ce5a843b5fba36146adb
+------------------------------
+name: ireadtoomuchnews
+proxywallet: 0x3da842c722f7b6b429b5e0ff4dc6a4da065b8262
+link to profile: https://polymarket.com/profile/0x3da842c722f7b6b429b5e0ff4dc6a4da065b8262
+------------------------------
+name: sicrex
+proxywallet: 0xc37c6c989bc5d86b3eb6095020899fedd585cd7e
+link to profile: https://polymarket.com/profile/0xc37c6c989bc5d86b3eb6095020899fedd585cd7e
+------------------------------
+name: Magamyman
+proxywallet: 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a
+link to profile: https://polymarket.com/profile/0x4dfd481c16d9995b809780fd8a9808e8689f6e4a
+------------------------------
+name: 0xD4ef3278fCd24e72246f129e89435515d28CF35F-1767885205013
+proxywallet: 0xd4ef3278fcd24e72246f129e89435515d28cf35f
+link to profile: https://polymarket.com/profile/0xd4ef3278fcd24e72246f129e89435515d28cf35f
+------------------------------
+name: Random26
+proxywallet: 0x26a4881eb78c18739669b92bd69a32e4cd9aaf3f
+link to profile: https://polymarket.com/profile/0x26a4881eb78c18739669b92bd69a32e4cd9aaf3f
+------------------------------
+name: ScottyNooo
+proxywallet: 0xbacd00c9080a82ded56f504ee8810af732b0ab35
+link to profile: https://polymarket.com/profile/0xbacd00c9080a82ded56f504ee8810af732b0ab35
+------------------------------
+name: 0x2B495
+proxywallet: 0x2b495e9d1c25794d6b38101ba44884e2ab90d0df
+link to profile: https://polymarket.com/profile/0x2b495e9d1c25794d6b38101ba44884e2ab90d0df
+------------------------------
+name: N/A
+proxywallet: 0x1abe1368601330a310162064e04d3c2628cb6497
+link to profile: https://polymarket.com/profile/0x1abe1368601330a310162064e04d3c2628cb6497
+------------------------------
+name: dfsdbfksjbf409fjnasapsl23
+proxywallet: 0xbd7f391b8d441af39886b55dc790cfe8d3b627a5
+link to profile: https://polymarket.com/profile/0xbd7f391b8d441af39886b55dc790cfe8d3b627a5
+------------------------------
+name: ballzimer
+proxywallet: 0xe1f12124ec26596ea8c9b7c3bbf7efae6842fbbf
+link to profile: https://polymarket.com/profile/0xe1f12124ec26596ea8c9b7c3bbf7efae6842fbbf
+------------------------------
+name: DonaldinhoTrumpito
+proxywallet: 0x7523cafcee7bcf2db9a79d80e0d79b88a9a54c4c
+link to profile: https://polymarket.com/profile/0x7523cafcee7bcf2db9a79d80e0d79b88a9a54c4c
+------------------------------
+name: Treadmilled
+proxywallet: 0xf4baccff188321440a1ed01a5d5fd89c3e1f5933
+link to profile: https://polymarket.com/profile/0xf4baccff188321440a1ed01a5d5fd89c3e1f5933
+------------------------------
+name: DickTurbin
+proxywallet: 0xb6bed94e75c333dae24eb9c80b3fef47ef3cfcfe
+link to profile: https://polymarket.com/profile/0xb6bed94e75c333dae24eb9c80b3fef47ef3cfcfe
+------------------------------
+name: N/A
+proxywallet: 0x311f215ca8405c1520681223da468feb9e8a331d
+link to profile: https://polymarket.com/profile/0x311f215ca8405c1520681223da468feb9e8a331d
+------------------------------
+name: ColdMarble
+proxywallet: 0xbb39ba863319281427a482c8714ffdf69cb7ee8a
+link to profile: https://polymarket.com/profile/0xbb39ba863319281427a482c8714ffdf69cb7ee8a
+------------------------------
+name: 0x39AaEd185b92e99a78249610cc14A589B764583C-1759470981616
+proxywallet: 0x39aaed185b92e99a78249610cc14a589b764583c
+link to profile: https://polymarket.com/profile/0x39aaed185b92e99a78249610cc14a589b764583c
+------------------------------
+name: anoin123
+proxywallet: 0x96489abcb9f583d6835c8ef95ffc923d05a86825
+link to profile: https://polymarket.com/profile/0x96489abcb9f583d6835c8ef95ffc923d05a86825
+------------------------------
+name: Morningstar22
+proxywallet: 0x5fbda3012b33020fd58265779b2836575d8cfb37
+link to profile: https://polymarket.com/profile/0x5fbda3012b33020fd58265779b2836575d8cfb37
+------------------------------
+name: Gtno
+proxywallet: 0xddd84bc075d5ebe2b4035fe9355acf9af40b4471
+link to profile: https://polymarket.com/profile/0xddd84bc075d5ebe2b4035fe9355acf9af40b4471
+------------------------------
+name: Contrarian - 7451
+proxywallet: 0x095dcfb123a4bc035ee6b0d624bab0cc964352cf
+link to profile: https://polymarket.com/profile/0x095dcfb123a4bc035ee6b0d624bab0cc964352cf
+------------------------------
+name: SlenderMan
+proxywallet: 0xab19716584931d81cd9e7763402673a64baa4876
+link to profile: https://polymarket.com/profile/0xab19716584931d81cd9e7763402673a64baa4876
+------------------------------
+name: Flipadelphia
+proxywallet: 0x448861155279dbf833d041b963e3ac854599e319
+link to profile: https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319
+------------------------------
+name: rusho
+proxywallet: 0x3511d64d63252373aa1ec592172724231b60e3bd
+link to profile: https://polymarket.com/profile/0x3511d64d63252373aa1ec592172724231b60e3bd
+------------------------------
+name: ImJustKen
+proxywallet: 0x9d84ce0306f8551e02efef1680475fc0f1dc1344
+link to profile: https://polymarket.com/profile/0x9d84ce0306f8551e02efef1680475fc0f1dc1344
+------------------------------
+name: SwissMiss
+proxywallet: 0xdbade4c82fb72780a0db9a38f821d8671aba9c95
+link to profile: https://polymarket.com/profile/0xdbade4c82fb72780a0db9a38f821d8671aba9c95
+------------------------------
+name: Kevindoto
+proxywallet: 0xcd71fd5370880f3d92bb941e628c05840fe0d127
+link to profile: https://polymarket.com/profile/0xcd71fd5370880f3d92bb941e628c05840fe0d127
+------------------------------
+name: Melody626
+proxywallet: 0xecaa8806a9a05049d7d5260a33dc924220e377a9
+link to profile: https://polymarket.com/profile/0xecaa8806a9a05049d7d5260a33dc924220e377a9
+------------------------------
+name: JohanKatz
+proxywallet: 0x6095156546880e6f542dc65f119a44c7106eb9fb
+link to profile: https://polymarket.com/profile/0x6095156546880e6f542dc65f119a44c7106eb9fb
+------------------------------
+name: IlIIllIIIllIIl
+proxywallet: 0x86cd93526a4e7ad201ed3d1c6f2647b61837504c
+link to profile: https://polymarket.com/profile/0x86cd93526a4e7ad201ed3d1c6f2647b61837504c
+------------------------------
+name: HaHaHeHe
+proxywallet: 0xf4f5f5f7600c3f43907e2c647f7dfa269e18f1c1
+link to profile: https://polymarket.com/profile/0xf4f5f5f7600c3f43907e2c647f7dfa269e18f1c1
+------------------------------
+name: Naichli
+proxywallet: 0x7a146c5e70c092d06be27097a5c770b49d0bd748
+link to profile: https://polymarket.com/profile/0x7a146c5e70c092d06be27097a5c770b49d0bd748
+------------------------------
+name: superstation
+proxywallet: 0x69891b1481e34384a0d564e5976b50270304b412
+link to profile: https://polymarket.com/profile/0x69891b1481e34384a0d564e5976b50270304b412
+------------------------------
+name: just.some.guy.2026
+proxywallet: 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a
+link to profile: https://polymarket.com/profile/0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a
+------------------------------
+name: e88888
+proxywallet: 0x0d15e2724df455f9e65b15104d21d76412a2c454
+link to profile: https://polymarket.com/profile/0x0d15e2724df455f9e65b15104d21d76412a2c454
+------------------------------
+name: chungguskhan
+proxywallet: 0x7744bfd749a70020d16a1fcbac1d064761c9999e
+link to profile: https://polymarket.com/profile/0x7744bfd749a70020d16a1fcbac1d064761c9999e
+------------------------------
+name: JustHereWaiting
+proxywallet: 0xd923b58e7874de549b0b9bd07db49eeb2878f400
+link to profile: https://polymarket.com/profile/0xd923b58e7874de549b0b9bd07db49eeb2878f400
+------------------------------
