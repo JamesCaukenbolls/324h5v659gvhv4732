@@ -1,0 +1,1152 @@
+=== AUDITED WHALE SPECIALIST REPORT: IRAN ===
+Logic: Threshold applies only to USDC Invested (Shares * Price >= $2000.0)
+
+>>> [START_ACTIVE_BETS_SECTION] <<<
+     Whale_Name                          Full_Proxy_Wallet                                        Market  USDC_Spent    Shares
+            7YE 0x933210182952eebf553a1c7ddc31430276840f89          US strikes Iran by February 5, 2026?   $2,041.22     8,877
+0x553125958129e 0x553125958129e46941d322e5e0272766913dc763 Will US or Israel strike Iran by January 31,    $4,782.66    59,297
+        axeaaxe 0xa2f1a3115377f690b85ffb1134b0c5f08e1a1c6c Khamenei out as Supreme Leader of Iran in 202   $2,414.52     5,253
+      coinxmoon 0xa9c37ebdb2a29f6e78eaa965c66d2656a022a742 Will the US not strike Iran by January 31, 20   $2,091.99     9,205
+       52centis 0xcb4c32ea10e917e5daac3710c64981aebdb66d64     Will the Iranian regime fall by March 31?   $2,379.55    17,589
+    Big.Chungus 0x06dcaa14f57d8a0573f5dc5940565e6de667af59          US strikes Iran by February 6, 2026?   $6,595.06    30,000
+    Big.Chungus 0x06dcaa14f57d8a0573f5dc5940565e6de667af59         US strikes Iran by February 13, 2026?   $4,479.85    15,000
+    Big.Chungus 0x06dcaa14f57d8a0573f5dc5940565e6de667af59         US strikes Iran by February 28, 2026?   $3,856.71    10,000
+           Anon 0x1abe1368601330a310162064e04d3c2628cb6497          US strikes Iran by January 31, 2026?  $10,499.86    63,803
+           Anon 0x1abe1368601330a310162064e04d3c2628cb6497      Israel strikes Iran by January 31, 2026?  $10,249.92    38,052
+           Anon 0x1abe1368601330a310162064e04d3c2628cb6497            US strikes Iran by March 31, 2026?   $8,549.91    29,724
+           Anon 0x1abe1368601330a310162064e04d3c2628cb6497             US strikes Iran by June 30, 2026?   $7,399.97    20,628
+           Anon 0x1abe1368601330a310162064e04d3c2628cb6497      Israel strikes Iran by January 16, 2026?   $3,029.99    18,421
+           Anon 0x1abe1368601330a310162064e04d3c2628cb6497          US strikes Iran by February 6, 2026?   $2,499.98    18,214
+0x74B4F9447B14b 0x74b4f9447b14b12308963fc048ae363eb0756bea Will the US next strike Iran on February 2, 2   $2,038.60     2,072
+        Will143 0xa8af4c7923857533b687df9bf02115156e3a325e Khamenei out as Supreme Leader of Iran by Feb   $9,422.32    10,707
+        Will143 0xa8af4c7923857533b687df9bf02115156e3a325e          US strikes Iran by February 2, 2026?   $6,462.91     6,948
+        Will143 0xa8af4c7923857533b687df9bf02115156e3a325e             US strikes Iran by June 30, 2026?   $2,213.31     6,907
+        Will143 0xa8af4c7923857533b687df9bf02115156e3a325e Khamenei out as Supreme Leader of Iran in 202   $3,147.41     6,680
+        Will143 0xa8af4c7923857533b687df9bf02115156e3a325e            US strikes Iran by March 31, 2026?   $2,934.99     6,000
+        Will143 0xa8af4c7923857533b687df9bf02115156e3a325e         Will Khamenei leave Iran by March 31?   $2,738.89     3,128
+        Will143 0xa8af4c7923857533b687df9bf02115156e3a325e Will Khamenei leave Iran by February 28, 2026   $2,366.61     2,579
+          Mecky 0xa82b0e89cf734e2fa70cbd52ca65c77d64595220          Will US or Israel strike Iran first?   $3,361.71     4,954
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by February 2, 2026?   $4,596.25     5,007
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by February 3, 2026?   $4,035.03     4,844
+        slight- 0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4 Khamenei out as Supreme Leader of Iran by Mar $183,676.49   298,641
+        slight- 0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4     Will the Iranian regime fall before 2027? $141,039.71   223,871
+        slight- 0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4          US strikes Iran by January 26, 2026?   $6,657.77   157,075
+        slight- 0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4     Will the Iranian regime fall by March 31? $132,023.29   156,393
+        slight- 0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4 Khamenei out as Supreme Leader of Iran by Jun  $99,056.80   130,630
+        slight- 0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4          US strikes Iran by January 31, 2026?   $6,851.62    97,827
+        slight- 0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4      Will the Iranian regime fall by June 30?  $63,390.66    79,078
+        slight- 0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4   Will the Iranian regime fall by January 31?  $72,431.72    78,381
+    TheBigBlind 0x34d27af7413310a83ee83566ecd5a193e63c75a8 Khamenei out as Supreme Leader of Iran in 202 $106,550.93 1,005,862
+    TheBigBlind 0x34d27af7413310a83ee83566ecd5a193e63c75a8 Khamenei out as Supreme Leader of Iran by Jan  $29,930.40   400,000
+    TheBigBlind 0x34d27af7413310a83ee83566ecd5a193e63c75a8         Will the Iranian regime fall in 2025?  $14,537.50   276,984
+    TheBigBlind 0x34d27af7413310a83ee83566ecd5a193e63c75a8          US strikes Iran by January 29, 2026?   $2,573.50   100,000
+    TheBigBlind 0x34d27af7413310a83ee83566ecd5a193e63c75a8 Khamenei out as Supreme Leader of Iran by Feb  $10,000.00    50,000
+    TheBigBlind 0x34d27af7413310a83ee83566ecd5a193e63c75a8 Odds of Khamenei out as Supreme Leader of Ira   $2,225.71    31,796
+        Pokadur 0xd55c1a932c95ab20edfe23d359244dc55e38935d          US strikes Iran by January 31, 2026?   $3,999.99    37,398
+        Pokadur 0xd55c1a932c95ab20edfe23d359244dc55e38935d         US strikes Iran by February 28, 2026?   $6,000.00     9,666
+ireadtoomuchnew 0x3da842c722f7b6b429b5e0ff4dc6a4da065b8262          US strikes Iran by January 15, 2026?  $30,220.30   670,014
+ireadtoomuchnew 0x3da842c722f7b6b429b5e0ff4dc6a4da065b8262          US strikes Iran by January 31, 2026?  $39,073.41   114,451
+ireadtoomuchnew 0x3da842c722f7b6b429b5e0ff4dc6a4da065b8262          US strikes Iran by January 16, 2026?   $3,738.54    44,382
+ireadtoomuchnew 0x3da842c722f7b6b429b5e0ff4dc6a4da065b8262          US strikes Iran by January 23, 2026?   $7,841.71    37,230
+ireadtoomuchnew 0x3da842c722f7b6b429b5e0ff4dc6a4da065b8262          US strikes Iran by January 17, 2026?   $3,167.86    22,551
+   BaghdadDaddy 0x456a95ae90da8e5905e767afb1dbf86716a1395b          US strikes Iran by January 31, 2026?   $8,305.93    40,347
+   BaghdadDaddy 0x456a95ae90da8e5905e767afb1dbf86716a1395b Khamenei out as Supreme Leader of Iran by Mar   $5,999.98    22,222
+           ebxx 0x46b299188c0cd2c8e525628c32f64b3af76e0ce0          US strikes Iran by February 2, 2026?   $2,610.48   218,945
+           ebxx 0x46b299188c0cd2c8e525628c32f64b3af76e0ce0          US strikes Iran by January 31, 2026?   $8,340.26   145,921
+           ebxx 0x46b299188c0cd2c8e525628c32f64b3af76e0ce0      Israel strikes Iran by January 16, 2026?   $5,923.83    24,334
+    Treadmilled 0xf4baccff188321440a1ed01a5d5fd89c3e1f5933          US strikes Iran by January 31, 2026?  $11,473.31    49,293
+    Treadmilled 0xf4baccff188321440a1ed01a5d5fd89c3e1f5933         US strikes Iran by February 28, 2026?  $13,447.58    29,224
+    Treadmilled 0xf4baccff188321440a1ed01a5d5fd89c3e1f5933          US strikes Iran by January 26, 2026?   $5,469.59    27,000
+          sb911 0xca6e9879b0a83eb471f974e159f2483c08b546f2   Will the Iranian regime fall by January 31?   $7,810.58   101,976
+          sb911 0xca6e9879b0a83eb471f974e159f2483c08b546f2 Khamenei out as Supreme Leader of Iran by Jan   $3,241.00    36,319
+0x2E5C25D8dfbc5 0x2e5c25d8dfbc5de5eba626f28ad5ed7088a36e0d          US strikes Iran by January 31, 2026?   $3,101.98    21,937
+        mhass33 0x11a62ae3bbd6e9c51579fa4a38f430a7b1ab588b Khamenei out as Supreme Leader of Iran by Mar   $6,630.08    28,974
+        mhass33 0x11a62ae3bbd6e9c51579fa4a38f430a7b1ab588b          US strikes Iran by January 31, 2026?   $2,025.08    23,621
+         kentaa 0xe07a4a3c177f8e81f990ce5a843b5fba36146adb          US strikes Iran by January 31, 2026?  $24,994.14   153,064
+         kentaa 0xe07a4a3c177f8e81f990ce5a843b5fba36146adb          US strikes Iran by January 23, 2026?  $17,880.27   148,175
+   TheQuietRisk 0x0a854897a06d4999e5b2dde5693609f1428ffe9d          US strikes Iran by January 31, 2026?  $83,795.29   616,500
+   TheQuietRisk 0x0a854897a06d4999e5b2dde5693609f1428ffe9d Khamenei out as Supreme Leader of Iran by Jan  $32,726.94   349,800
+   TheQuietRisk 0x0a854897a06d4999e5b2dde5693609f1428ffe9d      Israel strikes Iran by January 31, 2026?  $31,371.88   195,891
+   TheQuietRisk 0x0a854897a06d4999e5b2dde5693609f1428ffe9d   Will the Iranian regime fall by January 31?   $8,613.55   107,900
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a          US strikes Iran by January 31, 2026?  $35,208.57    88,549
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a          US strikes Iran by January 17, 2026?  $14,184.01    27,802
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a            US strikes Iran by March 31, 2026?  $10,389.08    15,601
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a          US strikes Iran by January 16, 2026?   $6,226.57    13,849
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a          US strikes Iran by January 15, 2026?   $5,782.48    13,757
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a          US strikes Iran by January 18, 2026?   $4,397.74     7,435
+  pikachusplace 0x6adcccb0ea0b93a66e67f0d7b2b625b135a8beba Khamenei out as Supreme Leader of Iran by Feb  $11,482.78    53,453
+  pikachusplace 0x6adcccb0ea0b93a66e67f0d7b2b625b135a8beba      Israel strikes Iran by January 31, 2026?   $7,081.88    47,071
+  pikachusplace 0x6adcccb0ea0b93a66e67f0d7b2b625b135a8beba          US strikes Iran by January 31, 2026?   $4,099.97    40,025
+  pikachusplace 0x6adcccb0ea0b93a66e67f0d7b2b625b135a8beba          US strikes Iran by January 26, 2026?   $3,160.98    22,751
+  pikachusplace 0x6adcccb0ea0b93a66e67f0d7b2b625b135a8beba Khamenei out as Supreme Leader of Iran by Jan   $4,999.98    22,727
+0x878F74CF4EDbA 0x878f74cf4edba47579ad65b5e53a0e4612401755          US strikes Iran by January 31, 2026?  $10,494.31    35,330
+0x878F74CF4EDbA 0x878f74cf4edba47579ad65b5e53a0e4612401755          US strikes Iran by January 14, 2026?   $3,646.90    13,250
+0x878F74CF4EDbA 0x878f74cf4edba47579ad65b5e53a0e4612401755         US strikes Iran by February 28, 2026?   $3,500.00     8,000
+    Maduroputin 0x27278766fd894e493bd89d65413267d54274eef4          US strikes Iran by January 24, 2026?   $2,747.19    39,844
+    Maduroputin 0x27278766fd894e493bd89d65413267d54274eef4          US strikes Iran by January 31, 2026?   $4,497.18    32,976
+    Maduroputin 0x27278766fd894e493bd89d65413267d54274eef4          US strikes Iran by February 1, 2026?   $3,952.56    27,225
+    Maduroputin 0x27278766fd894e493bd89d65413267d54274eef4      Israel strikes Iran by January 16, 2026?   $3,016.11    19,928
+    Maduroputin 0x27278766fd894e493bd89d65413267d54274eef4 Will US or Israel strike Iran by January 31,    $2,385.65    15,251
+0x59DB194273ddC 0x59db194273ddc3f21244156da2a02a4f81ffd304          US strikes Iran by January 31, 2026?   $4,167.80    33,923
+     DickTurbin 0xb6bed94e75c333dae24eb9c80b3fef47ef3cfcfe          US strikes Iran by January 31, 2026?   $7,471.28    43,968
+       Altijdja 0xa5c527dc0369229d42323f0405aa217d47002e6b          US strikes Iran by January 31, 2026?   $4,128.36    37,608
+zelenskyyworeas 0x7b17619aaad110ed09bf998858bf7602a7f2abcd          US strikes Iran by January 31, 2026?   $4,999.99    14,286
+zelenskyyworeas 0x7b17619aaad110ed09bf998858bf7602a7f2abcd      Israel strikes Iran by January 31, 2026?   $2,999.99     9,959
+0x5Ee107a7B954E 0x5ee107a7b954e0f5b125fe7e470d05bb6fe39bc3          US strikes Iran by January 31, 2026?   $2,928.98    22,042
+0xaeC63Dad7d5F2 0xaec63dad7d5f2088d0151913e161fe819706b7e5          US strikes Iran by January 31, 2026?   $5,147.19    15,212
+           seqq 0x7964828b6b759d0240b78fd8947583876414f585          US strikes Iran by February 6, 2026?   $8,940.41    36,650
+           seqq 0x7964828b6b759d0240b78fd8947583876414f585 Khamenei out as Supreme Leader of Iran by Feb   $2,005.85     9,378
+  TheBigYulanda 0xf27c087cd0e6640505b21e027a9f4f9c47e0b5d8          US strikes Iran by January 31, 2026?   $4,031.72    12,097
+       czsamsun 0xbc3c2a5e9049d21b339613e7185585fbd90f3403          US strikes Iran by January 31, 2026?   $3,055.97    13,600
+       czsamsun 0xbc3c2a5e9049d21b339613e7185585fbd90f3403          US strikes Iran by January 23, 2026?   $4,500.00     9,000
+        Niki019 0xc53b7c3d88eadac6bf559e765cd858b3c4a37049     Will the Iranian regime fall by March 31?   $8,088.54    26,565
+        Niki019 0xc53b7c3d88eadac6bf559e765cd858b3c4a37049     Will the Iranian regime fall before 2027?  $10,160.00    17,949
+        Niki019 0xc53b7c3d88eadac6bf559e765cd858b3c4a37049 Khamenei out as Supreme Leader of Iran by Mar   $6,309.98    14,727
+        Niki019 0xc53b7c3d88eadac6bf559e765cd858b3c4a37049          US strikes Iran by January 31, 2026?   $3,068.36    12,506
+        Niki019 0xc53b7c3d88eadac6bf559e765cd858b3c4a37049   Israel x Iran ceasefire broken by July 11?    $2,288.32     8,529
+    Bigdondadda 0x1504eb4be96a50507583ebf24ffbe01a97a8434e         US strikes Iran by February 13, 2026?   $2,058.74     4,651
+        0x2B495 0x2b495e9d1c25794d6b38101ba44884e2ab90d0df          US strikes Iran by January 31, 2026?  $19,133.10    70,359
+        0x2B495 0x2b495e9d1c25794d6b38101ba44884e2ab90d0df         US strikes Iran by February 28, 2026?  $16,200.00    30,000
+        0x2B495 0x2b495e9d1c25794d6b38101ba44884e2ab90d0df      Israel strikes Iran by January 31, 2026?   $2,212.65     7,654
+      yuzusauce 0xda7d78f07cfb8bf638502768804b5f3909bdb858          US strikes Iran by February 6, 2026?   $2,999.99    11,111
+0x2867d45A84b33 0x2867d45a84b339c41e605add1aff3c0363cc3a8d          US strikes Iran by January 31, 2026?   $6,999.99    10,000
+0xDdF449fC36375 0xddf449fc36375beb7a887b41b54a29817c662680          US strikes Iran by January 31, 2026?   $2,299.99    16,190
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c Khamenei out as Supreme Leader of Iran by Jan   $9,373.42   267,521
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c          US strikes Iran by January 14, 2026?   $7,994.26    56,520
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c          US strikes Iran by January 15, 2026?   $2,430.19    20,776
+      ncaadegen 0x79cbe829f3f5f879a83d9bd6859eec7ace889ed3          US strikes Iran by January 14, 2026?   $5,000.00    14,772
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee     Will the Iranian regime fall before 2027?  $93,931.86   184,441
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee Khamenei out as Supreme Leader of Iran in 202  $28,866.45    71,000
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee          US strikes Iran by January 14, 2026?   $5,440.10    44,012
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee Khamenei out as Supreme Leader of Iran by Jun  $12,607.08    22,870
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee      Will the Iranian regime fall by June 30?   $4,215.67     6,237
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee US recognizes Reza Pahlavi as leader of Iran    $3,040.00     4,000
+purecashmemorie 0x5f82fe5a35d3e1d499712753377fa725537f9b01          US strikes Iran by January 14, 2026?   $2,016.46    88,267
+0x110fCF4471710 0x110fcf447171007b041dfe429b36771732dd23c9          US strikes Iran by January 14, 2026?   $3,723.35    17,175
+   CryptoSaiyan 0x020b8d14cf7624c6ac532f85ef76d142ba9bf42e          US strikes Iran by January 14, 2026?   $3,601.28    16,831
+     Yakira2025 0x6bcfeac36a7a11b001d99932f7a2831a9852324e Khamenei out as Supreme Leader of Iran by Mar  $18,765.09    73,368
+     Yakira2025 0x6bcfeac36a7a11b001d99932f7a2831a9852324e          US strikes Iran by January 14, 2026?   $2,173.33    12,929
+     Yakira2025 0x6bcfeac36a7a11b001d99932f7a2831a9852324e          US strikes Iran by January 16, 2026?   $2,999.49    11,794
+   Skoobidoobnj 0xfe6eee00d36717359578ddb4d6e091d56bc9074e          US strikes Iran by January 14, 2026?  $18,666.57   106,138
+     BOOOOOMMMM 0xfd66d7ed45d7962ad009e669cdaec9319e38fb6d          US strikes Iran by January 14, 2026?   $4,249.64    37,500
+JustGotLiquidat 0x0240b9f5b713b34741e62ee8b7cf55ff5da6e3a1          US strikes Iran by January 30, 2026?   $4,343.34    81,252
+JustGotLiquidat 0x0240b9f5b713b34741e62ee8b7cf55ff5da6e3a1          US strikes Iran by January 14, 2026?  $11,773.23    74,189
+          OAK86 0x362cbd3c72ffcaa4671121eef5d333e5a32539db          US strikes Iran by January 14, 2026?   $3,332.30    21,677
+          OAK86 0x362cbd3c72ffcaa4671121eef5d333e5a32539db          US strikes Iran by January 13, 2026?   $2,760.63    20,035
+thejuicesofthew 0x285171fec5a9a6e7b8354a79f6dbf571a091dd19          US strikes Iran by January 14, 2026?   $3,999.97    20,721
+thejuicesofthew 0x285171fec5a9a6e7b8354a79f6dbf571a091dd19 Khamenei out as Supreme Leader of Iran by Mar   $4,405.29    13,254
+thejuicesofthew 0x285171fec5a9a6e7b8354a79f6dbf571a091dd19 Khamenei out as Supreme Leader of Iran by Jan   $2,999.98    12,417
+   redfoxbunion 0x38692cead875c0cd862052efbff8f6add7310e3c          US strikes Iran by January 14, 2026?   $7,740.47    37,691
+   redfoxbunion 0x38692cead875c0cd862052efbff8f6add7310e3c             US forces enter Iran by March 31?   $2,965.22    13,383
+     770monster 0x54bbe67447f58d3baa049f08c88c2bc154b059c7          US strikes Iran by January 14, 2026?   $2,856.65    26,146
+         Kettle 0xb4f2310271b208f35b543bde10522db44cf67851          US strikes Iran by January 31, 2026?  $21,908.90    32,177
+         Kettle 0xb4f2310271b208f35b543bde10522db44cf67851          US strikes Iran by January 14, 2026?   $4,676.39    17,153
+         Kettle 0xb4f2310271b208f35b543bde10522db44cf67851     Will the Iranian regime fall by March 31?   $3,590.00     5,000
+         Cartel 0x6cf9666d226fd3d660667f309eda8e1d56e79d9f          US strikes Iran by January 14, 2026?   $4,000.97    25,005
+         Oddsie 0xb27352d529c62e9167ce96a6cd20e99d51efaa63   Will the Iranian regime fall by January 31?   $3,127.25    25,177
+         Oddsie 0xb27352d529c62e9167ce96a6cd20e99d51efaa63          US strikes Iran by January 14, 2026?   $4,591.35    18,764
+         Oddsie 0xb27352d529c62e9167ce96a6cd20e99d51efaa63     Will the Iranian regime fall before 2027?   $2,519.10     5,345
+0xcF3C431A43305 0xcf3c431a43305db6e775f3d0fb975d99c2762ef9          US strikes Iran by January 15, 2026?   $2,802.92     9,015
+0xcF3C431A43305 0xcf3c431a43305db6e775f3d0fb975d99c2762ef9      Israel strikes Iran by January 16, 2026?   $2,483.70     8,817
+0xcF3C431A43305 0xcf3c431a43305db6e775f3d0fb975d99c2762ef9          US strikes Iran by January 31, 2026?   $2,132.00     8,200
+      cmsquared 0xb5326b8f8a5ebba2a90db977f19b015829e55000          US strikes Iran by January 15, 2026?   $3,268.95     6,650
+  HedgeOfAHedge 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d            US strikes Iran by March 31, 2026?  $18,790.59    36,318
+  HedgeOfAHedge 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d         US strikes Iran by February 28, 2026?  $10,539.14    22,517
+  HedgeOfAHedge 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d Khamenei out as Supreme Leader of Iran by Jun   $5,796.74    15,522
+0xDc9DC5BB21bb5 0xdc9dc5bb21bb5e8bc8059651e230eb623ed6930f Will US or Israel strike Iran by February 15,   $2,570.24     5,888
+StrakkeGroeneBr 0x46272ed804669c9b47c0e34258acf1aa12072802          US strikes Iran by February 6, 2026?   $2,200.00    10,000
+StrakkeGroeneBr 0x46272ed804669c9b47c0e34258acf1aa12072802 Khamenei out as Supreme Leader of Iran by Mar   $2,808.34     4,700
+   fatalityseal 0x799435e6f356fe77446a783093db4560bf16c512 Will US or Israel strike Iran by March 31, 20   $4,462.22     8,226
+   fatalityseal 0x799435e6f356fe77446a783093db4560bf16c512            US strikes Iran by March 31, 2026?   $3,803.77     8,226
+   fatalityseal 0x799435e6f356fe77446a783093db4560bf16c512         US strikes Iran by February 28, 2026?   $3,652.24     5,212
+ArmageddonRewar 0xc8ab97a9089a9ff7e6ef0688e6e591a066946418            US strikes Iran by March 31, 2026?   $7,244.01    12,878
+ArmageddonRewar 0xc8ab97a9089a9ff7e6ef0688e6e591a066946418     Will the Iranian regime fall before 2027?   $3,532.94     9,673
+ArmageddonRewar 0xc8ab97a9089a9ff7e6ef0688e6e591a066946418 Khamenei out as Supreme Leader of Iran in 202   $4,211.69     8,250
+ArmageddonRewar 0xc8ab97a9089a9ff7e6ef0688e6e591a066946418         US strikes Iran by February 28, 2026?   $3,225.77     7,475
+ArmageddonRewar 0xc8ab97a9089a9ff7e6ef0688e6e591a066946418 Khamenei out as Supreme Leader of Iran by Jun   $2,187.04     6,073
+ArmageddonRewar 0xc8ab97a9089a9ff7e6ef0688e6e591a066946418         Israel strikes Iran by June 30, 2026?   $3,071.67     5,129
+ArmageddonRewar 0xc8ab97a9089a9ff7e6ef0688e6e591a066946418             US strikes Iran by June 30, 2026?   $2,867.20     4,500
+           Anon 0x20feb9e0eb8e9b7196fa59c90cb6143ba0ebf411         US strikes Iran by February 28, 2026?  $16,168.95    31,399
+           Anon 0x20feb9e0eb8e9b7196fa59c90cb6143ba0ebf411            US strikes Iran by March 31, 2026?   $7,626.99    10,786
+           Anon 0x20feb9e0eb8e9b7196fa59c90cb6143ba0ebf411             US strikes Iran by June 30, 2026?   $6,170.98     9,779
+       Amrosein 0x706ccabb8023add7fe4e773aaaab812eb2d6a94b Khamenei out as Supreme Leader of Iran in 202  $10,677.31    17,715
+       Amrosein 0x706ccabb8023add7fe4e773aaaab812eb2d6a94b Khamenei out as Supreme Leader of Iran by Jun   $7,278.55    16,400
+       Amrosein 0x706ccabb8023add7fe4e773aaaab812eb2d6a94b            US strikes Iran by March 31, 2026?   $6,153.73    11,955
+        de5nuts 0x80a0da00fbdc8440b0ef601341f14c3e24795708     Israel strikes Iran by February 28, 2026?  $10,396.23    28,701
+        de5nuts 0x80a0da00fbdc8440b0ef601341f14c3e24795708 Israel x Iran ceasefire broken by March 31, 2   $9,531.05    17,934
+        de5nuts 0x80a0da00fbdc8440b0ef601341f14c3e24795708            US strikes Iran by March 31, 2026?   $7,390.25    16,377
+        de5nuts 0x80a0da00fbdc8440b0ef601341f14c3e24795708         Iran Strike on Israel by February 28?   $5,166.05    13,627
+        de5nuts 0x80a0da00fbdc8440b0ef601341f14c3e24795708    Iran strike on US military by February 28?   $2,884.29    10,100
+        de5nuts 0x80a0da00fbdc8440b0ef601341f14c3e24795708         US strikes Iran by February 28, 2026?   $2,259.37     5,379
+          ca4ok 0xd70b0891967b7881d4c146e19c0c849eb2ca734b            US strikes Iran by March 31, 2026?   $9,995.97    17,537
+          bccbl 0x0e19858c2a8deaa569205b7a72ebe60365501061            US strikes Iran by March 31, 2026?   $9,999.99    14,925
+          bccbl 0x0e19858c2a8deaa569205b7a72ebe60365501061         US strikes Iran by February 28, 2026?   $6,299.98    12,337
+          bccbl 0x0e19858c2a8deaa569205b7a72ebe60365501061          US strikes Iran by February 2, 2026?  $10,999.99    11,533
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65         US strikes Iran by February 28, 2026?  $31,764.07    88,000
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65         US strikes Iran by February 13, 2026?   $3,535.83    17,200
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65          US strikes Iran by February 2, 2026?  $16,410.18    16,599
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65            US strikes Iran by March 31, 2026?   $6,599.98    15,000
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65          US strikes Iran by February 6, 2026?   $6,544.98     7,000
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65          US strikes Iran by February 4, 2026?   $3,084.75     3,200
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65          US strikes Iran by February 3, 2026?   $2,445.00     2,500
+persianfreedoml 0x96f452cb979b24e4ad4af05338b7a34a60d7edc5 Khamenei out as Supreme Leader of Iran by Jun  $10,920.22    23,110
+persianfreedoml 0x96f452cb979b24e4ad4af05338b7a34a60d7edc5            US strikes Iran by March 31, 2026?   $5,149.33     9,903
+persianfreedoml 0x96f452cb979b24e4ad4af05338b7a34a60d7edc5         US strikes Iran by February 28, 2026?   $2,032.44     4,324
+          Pytus 0x1fa35bd1435def4701e626b85c54370e8952da4a         US strikes Iran by February 28, 2026?  $57,425.93    99,198
+          Pytus 0x1fa35bd1435def4701e626b85c54370e8952da4a Khamenei out as Supreme Leader of Iran by Feb   $6,719.26    40,439
+          Pytus 0x1fa35bd1435def4701e626b85c54370e8952da4a Will France, UK, or Germany strike Iran by Fe   $3,443.65    34,555
+          Pytus 0x1fa35bd1435def4701e626b85c54370e8952da4a            US strikes Iran by March 31, 2026?   $6,141.75     9,128
+          wds42 0x0a26054fe174697bf6be759c4b600fdb830d1851            US strikes Iran by March 31, 2026?   $9,154.87    15,500
+          wds42 0x0a26054fe174697bf6be759c4b600fdb830d1851         US strikes Iran by February 28, 2026?   $7,039.99    14,204
+ImHereForTheRew 0x3a8651c42ac19aa3e3141531a298abc72f51dea8         US strikes Iran by February 13, 2026?   $2,630.66    18,110
+ImHereForTheRew 0x3a8651c42ac19aa3e3141531a298abc72f51dea8             US strikes Iran by June 30, 2026?  $11,340.76    17,814
+ImHereForTheRew 0x3a8651c42ac19aa3e3141531a298abc72f51dea8            US strikes Iran by March 31, 2026?   $6,766.13    12,351
+ImHereForTheRew 0x3a8651c42ac19aa3e3141531a298abc72f51dea8         US strikes Iran by February 28, 2026?   $3,278.28     8,473
+      big-short 0x63c652270a37e53a170303b6b264a2aa835743a5            US strikes Iran by March 31, 2026?   $7,283.99    14,263
+      big-short 0x63c652270a37e53a170303b6b264a2aa835743a5         US strikes Iran by February 13, 2026?   $2,327.83     2,782
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35 Will Trump nominate Stephen Miran as the next   $4,149.95   169,462
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35          US strikes Iran by February 6, 2026?  $10,599.04    37,116
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35         US strikes Iran by February 28, 2026?   $9,046.64    20,443
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35 Will Khamenei leave Iran by February 28, 2026  $13,627.27    14,397
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35         Will Khamenei leave Iran by March 31?  $12,494.01    13,705
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35            US strikes Iran by March 31, 2026?   $7,280.74    13,523
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35 Will the US next strike Iran on January 31, 2  $12,507.07    12,528
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35 Will the US not strike Iran by January 31, 20  $11,079.05    11,172
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35         US strikes Iran by February 13, 2026?   $3,445.40    11,094
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35         Iran Strike on Israel by February 28?   $3,831.45    10,125
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35 Will US or Israel strike Iran by February 15,   $3,585.41     8,732
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35 Khamenei out as Supreme Leader of Iran in 202   $3,210.59     8,063
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35 Will the US next strike Iran in January 2026    $6,124.65     6,158
+          jyPoz 0x6cf9036f20ef749ae5236f662f2557ccab92cffd            US strikes Iran by March 31, 2026?   $8,266.98    16,620
+      edwinkang 0x46679fb51fbe6772b5c7d6c65983a55f1cb1cab0            US strikes Iran by March 31, 2026?   $5,200.00    10,000
+            cqs 0xdfe3fedc5c7679be42c3d393e99d4b55247b73c4             US strikes Iran by June 30, 2026?   $4,383.06     6,642
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95 Khamenei out as Supreme Leader of Iran by Mar $330,669.68   456,012
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95 Khamenei out as Supreme Leader of Iran by Feb $125,732.03   157,817
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95     Will the Iranian regime fall by March 31?  $47,348.32    60,177
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95 Khamenei out as Supreme Leader of Iran by Jun  $28,554.42    46,305
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95      Will the Iranian regime fall by June 30?  $31,396.94    44,887
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95            US strikes Iran by March 31, 2026?  $13,993.14    30,837
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95             US strikes Iran by June 30, 2026?  $12,756.92    23,316
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95         US strikes Iran by February 28, 2026?  $10,847.72    22,269
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95         US strikes Iran by February 13, 2026?  $12,959.77    20,500
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95     Will the Iranian regime fall before 2027?  $10,966.82    17,323
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95 Will the US not strike Iran by January 31, 20   $5,774.98     7,500
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95          US strikes Iran by February 6, 2026?   $4,084.64     6,159
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95          US strikes Iran by February 2, 2026?   $3,660.04     5,105
+      SwissMiss 0xdbade4c82fb72780a0db9a38f821d8671aba9c95         Will Khamenei leave Iran by March 31?   $3,949.98     5,000
+     abracadabr 0x10e420926d84ddbb9042a573323d6a745d98b019             US strikes Iran by June 30, 2026?   $7,777.81    14,600
+          4chen 0x75322cd79943489a4a747587afd4cbbecf57c6fc             US strikes Iran by June 30, 2026?   $3,587.66     5,480
+ top-g-official 0x68c3859e1b76a7d0cbab5698feab0309de5d99c4             US strikes Iran by June 30, 2026?   $2,500.00     4,098
+       zhiming1 0x78da7d0c4bd689b6d608abb7065f19ed6b8eb975             US strikes Iran by June 30, 2026?   $3,060.00     4,500
+        Skapir2 0x8cf69c95e541ced8ff5eb28fb5dba22988a331ff          US strikes Iran by January 23, 2026?   $3,448.77    17,932
+        Skapir2 0x8cf69c95e541ced8ff5eb28fb5dba22988a331ff             US strikes Iran by June 30, 2026?   $2,222.24     4,115
+ HotSulphurMAGA 0x566d32ba7a326f1a1bb0b7d3555215f14421d58f             US strikes Iran by June 30, 2026?   $2,404.54     3,394
+0xE7ea64e9acF44 0xd7ea64e9acf4427678febb7cc9baedf7995cdd4e             US strikes Iran by June 30, 2026?   $6,482.11     8,718
+testiclepulveri 0x7db2ee2b58c0eb9dc908d0b261852a37002c3ce5             US strikes Iran by June 30, 2026?   $2,209.31     3,625
+         Shinzo 0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d             US strikes Iran by June 30, 2026?   $2,902.08     4,604
+       TulipoII 0x5666ffa1ca295ef3161f950547480a63115ac630             US strikes Iran by June 30, 2026?   $4,796.87     9,753
+       TulipoII 0x5666ffa1ca295ef3161f950547480a63115ac630         Israel strikes Iran by June 30, 2026?   $6,154.04     9,410
+       TulipoII 0x5666ffa1ca295ef3161f950547480a63115ac630          US strikes Iran by January 31, 2026?   $5,818.87     7,400
+       TulipoII 0x5666ffa1ca295ef3161f950547480a63115ac630      Israel strikes Iran by January 31, 2026?   $4,251.92     5,600
+      seems1126 0x6b68f9f87a6dcfe9423c6bc1fbd7a653d6892c57             US strikes Iran by June 30, 2026?   $5,642.20    10,412
+TheEvilMoneyDes 0xa7034f35042c92e8878f26c98953b3627ced6a73 Khamenei out as Supreme Leader of Iran in 202   $2,027.99     3,869
+TheEvilMoneyDes 0xa7034f35042c92e8878f26c98953b3627ced6a73             US strikes Iran by June 30, 2026?   $2,009.00     3,459
+DonaldinhoTrump 0x7523cafcee7bcf2db9a79d80e0d79b88a9a54c4c             US strikes Iran by June 30, 2026?  $16,628.19    24,983
+   How.Dare.You 0x4bbe10ba5b7f6df147c0dae17b46c44a6e562cf3             US strikes Iran by June 30, 2026?   $6,000.00    10,000
+   How.Dare.You 0x4bbe10ba5b7f6df147c0dae17b46c44a6e562cf3         Israel strikes Iran by June 30, 2026?   $5,700.00    10,000
+ThatsWhatXiSaid 0x9d736920e486176e7df7a76fa218f1ebd853216b             US strikes Iran by June 30, 2026?  $10,999.98    20,000
+ThatsWhatXiSaid 0x9d736920e486176e7df7a76fa218f1ebd853216b Khamenei out as Supreme Leader of Iran by Feb   $4,573.96     5,500
+ThatsWhatXiSaid 0x9d736920e486176e7df7a76fa218f1ebd853216b          US strikes Iran by February 2, 2026?   $3,956.00     4,000
+ThatsWhatXiSaid 0x9d736920e486176e7df7a76fa218f1ebd853216b     Will the Iranian regime fall by March 31?   $2,872.82     3,564
+ThatsWhatXiSaid 0x9d736920e486176e7df7a76fa218f1ebd853216b         US strikes Iran by February 28, 2026?   $2,099.99     3,000
+ThatsWhatXiSaid 0x9d736920e486176e7df7a76fa218f1ebd853216b          US strikes Iran by February 3, 2026?   $2,025.73     2,076
+          11122 0x011f2d377e56119fb09196dffb0948ae55711122   Will the Iranian regime fall by January 31?   $4,378.77   175,123
+          11122 0x011f2d377e56119fb09196dffb0948ae55711122     Will the Iranian regime fall by March 31?  $22,654.39    29,819
+       LuckyWin 0x59229282121256ed2d629ce5adf0e04cc7fb3388             US strikes Iran by June 30, 2026?  $18,920.48    29,340
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca             US strikes Iran by June 30, 2026?   $2,009.97     3,000
+        meowtai 0x72a22d4d155079da8f50c89d4c6c03b6428e7b65             US strikes Iran by June 30, 2026?   $4,219.94     7,000
+   yaojianqiang 0x5caa4a4c26637be27e772ca645684b50f2f7953f             US strikes Iran by June 30, 2026?   $2,090.71     3,267
+        eastpak 0x06ac70013cd0c7992ec830ad5df9f7f66d5b79ec Khamenei out as Supreme Leader of Iran by Mar  $12,718.81    17,660
+        eastpak 0x06ac70013cd0c7992ec830ad5df9f7f66d5b79ec Khamenei out as Supreme Leader of Iran by Feb   $6,183.97     7,200
+0x22221ae092DBe 0x22221ae092dbe8ae5e2502360100fa328b0e3f39             US strikes Iran by June 30, 2026?   $2,055.00     3,000
+maison-boisvert 0x778e71b73b79da4408efa0b344538bb864c76645             US strikes Iran by June 30, 2026?   $2,250.00     3,600
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7             US strikes Iran by June 30, 2026?   $7,280.31    22,973
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7         US strikes Iran by February 13, 2026?   $3,412.75    13,183
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7                 Will the US strike Iran next?   $5,613.55     6,553
+         Arbguy 0x53e55bc7cb3d67ad177c023ce891ad076a9d6177 Khamenei out as Supreme Leader of Iran by Feb  $25,414.27   153,322
+         Arbguy 0x53e55bc7cb3d67ad177c023ce891ad076a9d6177 Will the US not strike Iran by January 31, 20  $13,826.36   127,289
+         Arbguy 0x53e55bc7cb3d67ad177c023ce891ad076a9d6177          US strikes Iran by February 6, 2026?   $5,999.98   100,000
+         Arbguy 0x53e55bc7cb3d67ad177c023ce891ad076a9d6177 Will US or Israel strike Iran by February 15,  $11,500.00    50,000
+         Arbguy 0x53e55bc7cb3d67ad177c023ce891ad076a9d6177         US strikes Iran by February 13, 2026?   $4,250.00    25,000
+         Arbguy 0x53e55bc7cb3d67ad177c023ce891ad076a9d6177     Israel strikes Iran by February 28, 2026?   $7,499.99    25,000
+         Arbguy 0x53e55bc7cb3d67ad177c023ce891ad076a9d6177 Khamenei out as Supreme Leader of Iran by Jun   $2,400.00    10,000
+         Arbguy 0x53e55bc7cb3d67ad177c023ce891ad076a9d6177 Khamenei out as Supreme Leader of Iran by Mar   $2,400.00    10,000
+Realdonaldtrump 0x39de34d6aa6674d5004eff3d158565e33cfca94b          US strikes Iran by February 1, 2026?   $2,977.56    38,127
+       comon119 0xc3c3b3ef304ddbea39fa2246e683a71da5d0eec8 Khamenei out as Supreme Leader of Iran in 202  $45,320.35   249,999
+     Snow-White 0xa81eefec9c08fa157d855f1ac5caf8feab1903dc          US strikes Iran by February 1, 2026?   $3,515.96    38,377
+     Snow-White 0xa81eefec9c08fa157d855f1ac5caf8feab1903dc          US strikes Iran by February 2, 2026?   $8,358.64    10,020
+     Snow-White 0xa81eefec9c08fa157d855f1ac5caf8feab1903dc         Will Khamenei leave Iran by March 31?   $8,737.40     9,898
+     Snow-White 0xa81eefec9c08fa157d855f1ac5caf8feab1903dc Will Khamenei leave Iran by February 28, 2026   $7,408.69     8,037
+0x0F7EBA5024E19 0x0f7eba5024e19f490d40be08895fc7983562063f Will the US next strike Iran on February 1, 2  $14,550.62    14,850
+      ImJustKen 0x9d84ce0306f8551e02efef1680475fc0f1dc1344   Will the Iranian regime fall by January 31?   $3,506.01   101,937
+      ImJustKen 0x9d84ce0306f8551e02efef1680475fc0f1dc1344         US strikes Iran by February 28, 2026?  $47,449.53    88,487
+      ImJustKen 0x9d84ce0306f8551e02efef1680475fc0f1dc1344             US strikes Iran by June 30, 2026?  $32,705.47    76,782
+      ImJustKen 0x9d84ce0306f8551e02efef1680475fc0f1dc1344            US strikes Iran by March 31, 2026?  $40,454.72    69,885
+      ImJustKen 0x9d84ce0306f8551e02efef1680475fc0f1dc1344         Will Khamenei leave Iran by March 31?  $39,622.73    46,866
+      ImJustKen 0x9d84ce0306f8551e02efef1680475fc0f1dc1344     Will the Iranian regime fall by March 31?   $4,020.29    26,717
+      ImJustKen 0x9d84ce0306f8551e02efef1680475fc0f1dc1344        Israel strikes Iran by March 31, 2026?  $16,995.04    24,674
+      ImJustKen 0x9d84ce0306f8551e02efef1680475fc0f1dc1344     Will the Iranian regime fall before 2027?   $6,148.89    24,412
+      ImJustKen 0x9d84ce0306f8551e02efef1680475fc0f1dc1344         Israel strikes Iran by June 30, 2026?   $8,395.60    17,110
+      ImJustKen 0x9d84ce0306f8551e02efef1680475fc0f1dc1344 Khamenei out as Supreme Leader of Iran by Jun   $9,245.82    13,996
+      ImJustKen 0x9d84ce0306f8551e02efef1680475fc0f1dc1344 Israel x Iran ceasefire broken by March 31, 2   $3,681.71     7,780
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e Will Trump nominate Stephen Miran as the next   $5,984.80   231,852
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e         US strikes Iran by February 28, 2026? $113,978.51   214,893
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e Khamenei out as Supreme Leader of Iran by Mar $141,596.01   206,847
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e          US strikes Iran by January 26, 2026?   $4,754.54   204,031
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e        Israel strikes Iran by March 31, 2026?  $23,359.00    47,215
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e     Will the Iranian regime fall by March 31?   $7,306.11    10,439
+       jefefe88 0x2ce36bb42acf2e728934d3af049176f1ae6f966b Khamenei out as Supreme Leader of Iran by Jun   $3,308.76     9,300
+        sanalid 0xbab61261c15b53e6a0caa2cd21e0098c725650a2          US strikes Iran by January 31, 2026?   $2,252.91     8,938
+         vrt484 0x6b33a0f291d9427ea4e392ef84892a18d4197a95         US strikes Iran by February 13, 2026?   $6,501.00    15,053
+         vrt484 0x6b33a0f291d9427ea4e392ef84892a18d4197a95          US strikes Iran by February 6, 2026?   $4,497.00    13,013
+        Alien18 0x22a94b68eff7ee0796782d5e5c952e8e40eedb6e          US strikes Iran by February 6, 2026?   $2,353.90     8,910
+        Alien18 0x22a94b68eff7ee0796782d5e5c952e8e40eedb6e         US strikes Iran by February 13, 2026?   $2,095.50     5,638
+    OkaneKasegu 0x5d748cf9e4f90dcbf26c25c7ed1a9c741e41ee45            US strikes Iran by March 31, 2026?   $2,180.26     3,893
+    OkaneKasegu 0x5d748cf9e4f90dcbf26c25c7ed1a9c741e41ee45      Will the Iranian regime fall by June 30?   $2,109.98     3,000
+       yameteV9 0x68fe494c5ca794f3f247f4ec2a8bf95e3ef28792         US strikes Iran by February 28, 2026?  $17,170.11    29,605
+       yameteV9 0x68fe494c5ca794f3f247f4ec2a8bf95e3ef28792         US strikes Iran by February 13, 2026?   $9,000.00    20,000
+0xfa55252479f7C 0xfa55252479f7cabebf957fc6ee27492ae4ac306a          US strikes Iran by February 6, 2026?   $3,079.43    12,098
+0x3e0045F5C1DE3 0x3e0045f5c1de3b01b981d424691b4ee7e0e5b8c9        Israel strikes Iran by March 31, 2026?   $6,900.51    13,603
+           Anon 0x0a52cb03fdb9e379cab8ca0c6ecfd997fb1e99da          US strikes Iran by January 23, 2026?   $2,349.91    40,619
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a             US forces enter Iran by March 31?   $2,997.66     3,658
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by February 5, 2026?   $2,028.67     2,237
+        Karajan 0x8e9eedf20dfa70956d49f608a205e402d9df38e4 Will Trump nominate Stephen Miran as the next   $2,528.32   192,385
+0xE29E814371A26 0xe29e814371a267ae8116edc0af7189cce6d1f2c6     Will the Iranian regime fall by March 31?   $4,042.33    22,889
+0xE29E814371A26 0xe29e814371a267ae8116edc0af7189cce6d1f2c6 Khamenei out as Supreme Leader of Iran by Feb   $2,160.00    12,000
+0xE29E814371A26 0xe29e814371a267ae8116edc0af7189cce6d1f2c6 Khamenei out as Supreme Leader of Iran by Mar   $2,607.36    11,627
+          flook 0x548bcd24d5926761bbbfd98d4950d5b7066e8390          US strikes Iran by February 3, 2026?   $5,504.39     5,640
+          flook 0x548bcd24d5926761bbbfd98d4950d5b7066e8390          US strikes Iran by February 4, 2026?   $3,387.92     3,500
+0x17c018F23d1bd 0x17c018f23d1bde0aa589f76570e4646938568ee9 Will the US not strike Iran by February 28, 2  $15,923.70    29,030
+       adaptive 0xf2e201a123e83070297ec73e3447e72962dc2093   Will the Iranian regime fall by January 31?   $3,605.42   299,478
+       adaptive 0xf2e201a123e83070297ec73e3447e72962dc2093 Khamenei out as Supreme Leader of Iran by Jan  $17,155.55   200,974
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3          US strikes Iran by February 6, 2026?   $7,532.11     8,946
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3            US strikes Iran by March 31, 2026?   $2,830.00     5,000
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3             US strikes Iran by June 30, 2026?   $2,480.00     5,000
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3 Khamenei out as Supreme Leader of Iran by Feb   $3,950.00     5,000
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3          US strikes Iran by February 2, 2026?   $4,959.99     5,000
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3 Will the US next strike Iran on January 31, 2   $4,689.99     5,000
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3 Khamenei out as Supreme Leader of Iran by Mar   $3,399.99     5,000
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3         US strikes Iran by February 13, 2026?   $3,149.98     5,000
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3 Will the US not strike Iran by January 31, 20   $4,449.97     5,000
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3 Will Khamenei leave Iran by February 28, 2026   $4,695.91     5,000
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3         US strikes Iran by February 28, 2026?   $2,574.48     4,950
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3     Will the Iranian regime fall by March 31?   $3,549.07     4,053
+        dwpoker 0x8e77537e059837d3c2ca5b4efe75e74e9498c4f3         Will Khamenei leave Iran by March 31?   $3,253.18     3,694
+        easynow 0xc15700bb8059622268598014618f89057ff2728c Will the US not strike Iran by January 31, 20   $3,259.05     3,721
+          Lixor 0xb5fbde3fe795a874fa0ded5fcd7c7ba17a34db5c          Iran Strike on Israel by January 31?   $6,947.84     8,302
+         borchi 0xbfb3b7bd96f923fc22ecc8fb416d4dc5d3b24b43          US strikes Iran by February 2, 2026?   $4,940.00     5,000
+         borchi 0xbfb3b7bd96f923fc22ecc8fb416d4dc5d3b24b43 Will the US next strike Iran in January 2026    $3,729.10     3,776
+      frosique1 0x91c7f544a6efad9825185c2bca1f1a95cc92b576 Will France, UK, or Germany strike Iran by Fe   $2,129.49     2,340
+    woshiLimpeh 0x2e4d05beafd81a6e85bc0c6a94820d61ef34f703 Will the US not strike Iran by January 31, 20   $7,838.66     9,900
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876 Will the US next strike Iran on February 1, 2 $109,833.25   110,473
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876 Will the US not strike Iran by January 31, 20  $76,793.86    79,480
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876 Will the US next strike Iran on January 31, 2  $29,939.97    30,000
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876          US strikes Iran by February 1, 2026?  $24,205.43    24,230
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876          US strikes Iran by February 2, 2026?  $17,885.36    21,087
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876         US strikes Iran by February 13, 2026?   $6,210.00     9,000
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876 Will the US next strike Iran on January 30, 2   $7,290.49     7,298
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876 Will the US next strike Iran in January 2026    $4,759.68     4,769
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9     Iran strike on US military by January 31?   $2,967.19    10,977
+ dontshowmyname 0x0c97325a81ad05c6b58ae30d12eaaec1b8451b68 Will US or Israel strike Iran by January 31,    $2,776.26     4,404
+       nigggboy 0xf55c1a3c58950d8b03eecc31d1a0d71aefc50afe Khamenei out as Supreme Leader of Iran by Mar   $4,999.99    15,254
+    Glenrockboy 0xfbce02dbc8f29065cbff38ef1da2ce04fa3aa28b Khamenei out as Supreme Leader of Iran by Mar   $6,784.97    22,207
+    Glenrockboy 0xfbce02dbc8f29065cbff38ef1da2ce04fa3aa28b Khamenei out as Supreme Leader of Iran by Feb   $3,194.46    17,449
+    Glenrockboy 0xfbce02dbc8f29065cbff38ef1da2ce04fa3aa28b     Will the Iranian regime fall by March 31?   $2,494.91     8,965
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc Will the US not strike Iran by January 31, 20 $379,620.00   380,000
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc Will the US next strike Iran on January 31, 2  $60,301.43    60,362
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc Khamenei out as Supreme Leader of Iran by Feb  $26,100.00    30,000
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc     Will the Iranian regime fall by March 31?   $5,268.00     6,000
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc          Iran Strike on Israel by January 31?   $2,502.88     2,505
+    bulltardiox 0xe9da8951bec489254b9b93a6682937c21be08826          US strikes Iran by January 15, 2026?   $2,175.29     2,433
+         ggmggn 0x8a37fe3a49a36de9facd04bd09ee379211f7c99c Will the US not strike Iran by January 31, 20   $4,916.44     5,421
+  just.some.guy 0x96c6740f9b58c5a38c9172147cd6266da06c34a2 Israel x Iran ceasefire broken by March 31, 2  $36,423.43    48,928
+  just.some.guy 0x96c6740f9b58c5a38c9172147cd6266da06c34a2        Israel strikes Iran by March 31, 2026?  $18,437.68    38,622
+  just.some.guy 0x96c6740f9b58c5a38c9172147cd6266da06c34a2 Will the US not strike Iran by January 31, 20   $4,960.82     6,693
+         nicept 0xa43956813bbcc603543eeda2b755600cea82d01d Will the US not strike Iran by January 31, 20   $4,276.08     5,618
+           Anon 0xfb0171eefe7d0db907dcf1d60dc677a2b866b811 Will the US not strike Iran by January 31, 20   $6,415.40     9,670
+           Anon 0xfb0171eefe7d0db907dcf1d60dc677a2b866b811          US strikes Iran by January 31, 2026?   $3,194.31     9,670
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by February 3, 2026?  $88,154.96    90,868
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by February 2, 2026?  $83,384.38    84,855
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by February 6, 2026?  $72,136.74    84,405
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by February 4, 2026?  $35,698.91    37,425
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will the US not strike Iran by January 31, 20  $22,754.46    25,995
+ RememberAmalek 0x6139c42e48cf190e67a0a85d492413b499336b7a         US strikes Iran by February 28, 2026?   $8,684.41    17,793
+ RememberAmalek 0x6139c42e48cf190e67a0a85d492413b499336b7a Khamenei out as Supreme Leader of Iran by Feb  $14,533.93    17,511
+ RememberAmalek 0x6139c42e48cf190e67a0a85d492413b499336b7a Will the US not strike Iran by January 31, 20  $14,949.85    15,000
+ RememberAmalek 0x6139c42e48cf190e67a0a85d492413b499336b7a            US strikes Iran by March 31, 2026?   $2,407.47     7,371
+   NiFengFanPan 0xd48a81db62f742c4e42d86dfc23a7ee345366e90 Khamenei out as Supreme Leader of Iran by Feb   $8,725.98    10,292
+   NiFengFanPan 0xd48a81db62f742c4e42d86dfc23a7ee345366e90 Khamenei out as Supreme Leader of Iran by Mar   $5,000.00     6,565
+   NiFengFanPan 0xd48a81db62f742c4e42d86dfc23a7ee345366e90          US strikes Iran by February 3, 2026?   $5,000.00     5,128
+   NiFengFanPan 0xd48a81db62f742c4e42d86dfc23a7ee345366e90      Will the Iranian regime fall by June 30?   $3,000.00     3,880
+   NiFengFanPan 0xd48a81db62f742c4e42d86dfc23a7ee345366e90 Will the US not strike Iran by January 31, 20   $3,000.00     3,817
+   NiFengFanPan 0xd48a81db62f742c4e42d86dfc23a7ee345366e90     Will the Iranian regime fall by March 31?   $3,000.00     3,432
+   NiFengFanPan 0xd48a81db62f742c4e42d86dfc23a7ee345366e90         Will Khamenei leave Iran by March 31?   $3,000.00     3,419
+         Lxxxxx 0xa3c64af237f6e12dd7a9ea95825f8dba30470547 Will the US not strike Iran by January 31, 20   $7,299.99    10,000
+      tunatyler 0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245         US strikes Iran by February 28, 2026?   $7,382.14    13,698
+      tunatyler 0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245 Khamenei out as Supreme Leader of Iran by Mar   $2,250.00     3,000
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303 Will the US next strike Iran on February 1, 2  $22,023.74    22,046
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303 Will the US next strike Iran on January 31, 2  $19,977.66    20,000
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303          Iran Strike on Israel by January 31?   $5,968.86     5,975
+       ondra123 0x662ce90c51d613a2975a536272e477ab7c38bfe7 Will the US not strike Iran by January 31, 20  $20,669.37    25,227
+       ondra123 0x662ce90c51d613a2975a536272e477ab7c38bfe7 Will US or Israel strike Iran by January 31,    $6,348.95    21,100
+        Pijanks 0x34469dad48d5c9dfb696c4a136d47f25b152b944 Will the US not strike Iran by January 31, 20   $2,327.64     2,556
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a Will the US not strike Iran by January 31, 20  $12,606.83    15,688
+       Kaevarii 0x9bd546c56e66c92fc6d2369432835042d3686428 Will the US not strike Iran by January 31, 20   $3,900.00     4,411
+     YoloNation 0xecefc7da07fa0b130b6ebfbbf669861248f0558a Will the US not strike Iran by January 31, 20  $12,636.45    15,483
+     YoloNation 0xecefc7da07fa0b130b6ebfbbf669861248f0558a          US strikes Iran by February 6, 2026?   $5,623.69     6,330
+            DFZ 0x727f3ca8053b8f1eb53b35a6da86a7dab37fbdc6         Iran Strike on Israel by February 28?   $2,500.00     3,746
+     thejoker96 0x329529e574926056dad6627e9677eef8511270f6 Will the US not strike Iran by January 31, 20   $9,173.23    10,371
+     thejoker96 0x329529e574926056dad6627e9677eef8511270f6 Khamenei out as Supreme Leader of Iran by Mar   $6,227.60     7,131
+0x6637808975ebf 0x6637808975ebf473e1efb5bca5596416c7eece15 Will the US not strike Iran by January 31, 20   $2,491.92     2,494
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8         US strikes Iran by February 28, 2026?   $3,911.99     8,000
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8 Khamenei out as Supreme Leader of Iran by Mar   $5,314.14     6,868
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8          US strikes Iran by February 2, 2026?   $5,463.50     5,676
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8 Khamenei out as Supreme Leader of Iran by Feb   $4,469.28     5,609
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8 Israel x Iran ceasefire broken by March 31, 2   $2,174.52     4,179
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8        Israel strikes Iran by March 31, 2026?   $2,020.40     3,602
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8 Will Iran close the Strait of Hormuz by March   $2,948.31     3,520
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8         Will Khamenei leave Iran by March 31?   $2,667.98     3,000
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8 Will US or Israel strike Iran by February 15,   $2,535.64     2,989
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8         US strikes Iran by February 13, 2026?   $2,241.40     2,731
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8          US strikes Iran by February 6, 2026?   $2,304.87     2,700
+     Mr..Nobody 0x06a22231b2d42f8704e85ef44c2dda278d9f8015 Will the US not strike Iran by January 31, 20   $4,454.72     4,742
+andromeda-galax 0xd524f59d2915f2c5baeb73ce325985612b012acc         US strikes Iran by February 28, 2026?   $2,331.07     4,770
+andromeda-galax 0xd524f59d2915f2c5baeb73ce325985612b012acc          US strikes Iran by February 2, 2026?   $3,543.80     4,209
+andromeda-galax 0xd524f59d2915f2c5baeb73ce325985612b012acc          US strikes Iran by February 1, 2026?   $2,229.47     2,588
+    Pasvikelva3 0x09d600cfc7437488da4892884c51843f244e0fda Khamenei out as Supreme Leader of Iran by Feb   $4,073.95     5,000
+    Pasvikelva3 0x09d600cfc7437488da4892884c51843f244e0fda Khamenei out as Supreme Leader of Iran by Mar   $2,969.99     4,000
+          FACTZ 0x40b168cd39b88c225938254793515e0870fbd3c9 Will the US not strike Iran by January 31, 20   $8,327.21    10,196
+    midgaralpha 0x33dd49d595ca9c26dbe02c4830f90334f4d7ef8a Will the US next strike Iran on February 1, 2   $7,955.98     8,000
+    midgaralpha 0x33dd49d595ca9c26dbe02c4830f90334f4d7ef8a Will the US not strike Iran by January 31, 20   $3,944.00     4,200
+    midgaralpha 0x33dd49d595ca9c26dbe02c4830f90334f4d7ef8a Khamenei out as Supreme Leader of Iran by Feb   $3,480.00     4,000
+    midgaralpha 0x33dd49d595ca9c26dbe02c4830f90334f4d7ef8a Khamenei out as Supreme Leader of Iran by Mar   $3,040.00     4,000
+    midgaralpha 0x33dd49d595ca9c26dbe02c4830f90334f4d7ef8a          US strikes Iran by February 2, 2026?   $2,514.89     3,030
+    midgaralpha 0x33dd49d595ca9c26dbe02c4830f90334f4d7ef8a          US strikes Iran by February 4, 2026?   $2,043.05     2,554
+       Pompeius 0x6640bd87f6e4b6e8d62457448bd1b3a4711a2202            US strikes Iran by March 31, 2026?   $2,693.78     5,089
+       Pompeius 0x6640bd87f6e4b6e8d62457448bd1b3a4711a2202         US strikes Iran by February 28, 2026?   $2,140.71     3,470
+         ford78 0xb766be2ee36ae2d42b236e3fb16dbfb317351d83         US strikes Iran by February 13, 2026?   $2,199.28     3,160
+       Thomas58 0x6fcac84365abab055cf438754ed5a14c78f605bc Khamenei out as Supreme Leader of Iran in 202  $71,895.84   308,463
+       Thomas58 0x6fcac84365abab055cf438754ed5a14c78f605bc Khamenei out as Supreme Leader of Iran by Feb  $36,540.38   190,823
+       Thomas58 0x6fcac84365abab055cf438754ed5a14c78f605bc Khamenei out as Supreme Leader of Iran by Mar  $21,000.00   100,000
+       Thomas58 0x6fcac84365abab055cf438754ed5a14c78f605bc Khamenei out as Supreme Leader of Iran by Jan   $2,480.68    11,965
+0xEF14B870b5326 0xef14b870b532647f29354ff24476d7bd5ff7c335 Khamenei out as Supreme Leader of Iran by Jan   $7,098.65    42,786
+0xEF14B870b5326 0xef14b870b532647f29354ff24476d7bd5ff7c335 Khamenei out as Supreme Leader of Iran by Feb   $2,996.98    13,926
+    VinceShelby 0x53821614977237082ab6ece055657b9d0438f18f Khamenei out as Supreme Leader of Iran by Feb  $34,419.48   179,714
+    VinceShelby 0x53821614977237082ab6ece055657b9d0438f18f Khamenei out as Supreme Leader of Iran by Jan  $33,419.23   171,812
+0x07Ac4baA9A716 0x07ac4baa9a7163edc5beec548c1d2848e10619a3 Khamenei out as Supreme Leader of Iran by Feb   $2,163.10    13,977
+          RoBro 0xe4846924a7e83a2f33f6af9cd1a3a0d61f55a143 Khamenei out as Supreme Leader of Iran by Feb   $2,357.78     8,468
+     Dragontree 0x2c3928af89565c352afe8e2a1b25deed77a056dc Khamenei out as Supreme Leader of Iran by Feb   $2,945.66    16,755
+     Dragontree 0x2c3928af89565c352afe8e2a1b25deed77a056dc            US strikes Iran by March 31, 2026?   $2,250.00     3,000
+     Dragontree 0x2c3928af89565c352afe8e2a1b25deed77a056dc Khamenei out as Supreme Leader of Iran by Mar   $2,027.47     2,750
+  Extravagance3 0xd10f60b88b8528db901b0fb7aecc07aa820cf12f         US strikes Iran by February 28, 2026?   $3,298.05     7,310
+0xF26B078D12665 0xf26b078d1266591795efb71c31356bc5af347e3e Khamenei out as Supreme Leader of Iran by Feb   $8,686.16    40,000
+0xF26B078D12665 0xf26b078d1266591795efb71c31356bc5af347e3e   Will Reza Pahlavi enter Iran by January 31?   $3,156.87    33,040
+0xF26B078D12665 0xf26b078d1266591795efb71c31356bc5af347e3e          US strikes Iran by January 16, 2026?   $3,871.50    23,390
+0xF26B078D12665 0xf26b078d1266591795efb71c31356bc5af347e3e         US strikes Iran by February 28, 2026?   $5,345.31     9,960
+           Anon 0xeec56ea25123680a6c8b5350a9f7061bd24d1862 Khamenei out as Supreme Leader of Iran by Feb   $2,499.99     9,990
+ PollsR4Dummies 0x008bf350637ce1ea308b3622a0d44116f9f3b476 Khamenei out as Supreme Leader of Iran by Feb   $3,600.00    18,000
+           unsx 0xf99f21209545865c45961f413b93b8a2c46b8742 Khamenei out as Supreme Leader of Iran by Jan   $3,563.86   126,683
+           unsx 0xf99f21209545865c45961f413b93b8a2c46b8742 Khamenei out as Supreme Leader of Iran by Feb  $10,729.80    51,215
+           unsx 0xf99f21209545865c45961f413b93b8a2c46b8742 Khamenei out as Supreme Leader of Iran by Mar   $6,970.55    25,000
+0x124Be0478A0F7 0x124be0478a0f7d996386d237832c5a2cfd8d8a69 Khamenei out as Supreme Leader of Iran by Feb   $2,545.67    14,426
+Quant-intellect 0x934c48284b955942cc8809a6faa7e606887dcd38     Will the Iranian regime fall by March 31?  $18,174.17    53,215
+Quant-intellect 0x934c48284b955942cc8809a6faa7e606887dcd38 Khamenei out as Supreme Leader of Iran by Mar  $20,518.98    51,877
+Quant-intellect 0x934c48284b955942cc8809a6faa7e606887dcd38     Will the Iranian regime fall before 2027?   $2,382.05     6,449
+Quant-intellect 0x934c48284b955942cc8809a6faa7e606887dcd38 Khamenei out as Supreme Leader of Iran by Feb   $2,349.05     6,222
+          YARIN 0x96085c28a60f3a0c5019b2413a438ab42e81040b Khamenei out as Supreme Leader of Iran by Feb   $2,075.88    11,537
+0xf0cb32bA16717 0xf0cb32ba1671757a6c2f27ddd61ab6df0f564e22     Will the Iranian regime fall before 2027?  $13,999.96    30,655
+      Roger1410 0x6ed913ba70f0f5dbcbd6648f2044718bb96bfebf     Will the Iranian regime fall by March 31?   $2,919.60    10,218
+TrumpFollower42 0x64db84746e703cc03e24b31d0ff248e36cc189bb      Will the Iranian regime fall by June 30?   $4,519.40    16,092
+TrumpFollower42 0x64db84746e703cc03e24b31d0ff248e36cc189bb        Israel strikes Iran by March 31, 2026?   $2,186.72     4,374
+0x0b30d7a048a27 0x0b30d7a048a270c8d7311f2e45344f105c9354f9 Khamenei out as Supreme Leader of Iran by Mar   $4,580.40    14,864
+0x0b30d7a048a27 0x0b30d7a048a270c8d7311f2e45344f105c9354f9 Khamenei out as Supreme Leader of Iran in 202   $6,415.98    11,438
+0x0b30d7a048a27 0x0b30d7a048a270c8d7311f2e45344f105c9354f9     Will the Iranian regime fall before 2027?   $2,768.78     9,010
+
+>>> [START_CLOSED_BETS_SECTION] <<<
+     Whale_Name                          Full_Proxy_Wallet                                        Market USDC_Invested Profit_Loss
+ cynical-reason 0xce66940dfe6dc18bc151d66d52a66eb2121bcc64      Israel strikes Iran by January 31, 2026?    $88,540.36  $27,770.25
+ cynical-reason 0xce66940dfe6dc18bc151d66d52a66eb2121bcc64 Khamenei out as Supreme Leader of Iran by Jan   $124,252.00  $16,023.82
+ cynical-reason 0xce66940dfe6dc18bc151d66d52a66eb2121bcc64 Khamenei out as Supreme Leader of Iran in 202   $130,532.03  $15,876.80
+ cynical-reason 0xce66940dfe6dc18bc151d66d52a66eb2121bcc64   Will the Iranian regime fall by January 31?    $23,214.03   $5,049.75
+ cynical-reason 0xce66940dfe6dc18bc151d66d52a66eb2121bcc64           Will Khamenei leave Iran by Jan 31?    $31,966.81   $4,885.05
+ cynical-reason 0xce66940dfe6dc18bc151d66d52a66eb2121bcc64          US strikes Iran by February 6, 2026?    $18,467.14   $3,411.50
+ cynical-reason 0xce66940dfe6dc18bc151d66d52a66eb2121bcc64 Khamenei out as Supreme Leader of Iran by Mar    $45,246.34   $3,246.21
+ cynical-reason 0xce66940dfe6dc18bc151d66d52a66eb2121bcc64              Israel strikes Iran before 2026?    $23,466.40   $2,762.65
+ cynical-reason 0xce66940dfe6dc18bc151d66d52a66eb2121bcc64      Israel strikes Iran by January 16, 2026?    $19,704.13   $2,463.39
+ cynical-reason 0xce66940dfe6dc18bc151d66d52a66eb2121bcc64            Israel strikes Iran by October 31?    $20,530.66   $2,322.49
+            7YE 0x933210182952eebf553a1c7ddc31430276840f89          US strikes Iran by January 31, 2026?     $5,599.56   $5,800.34
+            7YE 0x933210182952eebf553a1c7ddc31430276840f89 Khamenei out as Supreme Leader of Iran by Jan     $8,499.98   $2,408.79
+            7YE 0x933210182952eebf553a1c7ddc31430276840f89          US strikes Iran by January 31, 2026?    $12,267.99   $1,532.01
+            7YE 0x933210182952eebf553a1c7ddc31430276840f89          US strikes Iran by January 30, 2026?     $6,650.00     $350.00
+    greengasper 0xfb328b94ed05115259bbc48ba8182df1416edb85              Iran strike on Israel by Friday?     $9,973.43   $2,095.47
+    greengasper 0xfb328b94ed05115259bbc48ba8182df1416edb85         Israel x Iran ceasefire before July?      $8,807.98   $1,595.06
+    greengasper 0xfb328b94ed05115259bbc48ba8182df1416edb85  US military action against Iran by Saturday?     $4,000.00   $1,135.08
+    greengasper 0xfb328b94ed05115259bbc48ba8182df1416edb85             Israel strike on Iran on June 24?     $2,237.36     $603.67
+    greengasper 0xfb328b94ed05115259bbc48ba8182df1416edb85  US military action against Iran before July?    $19,745.60     $603.21
+       52centis 0xcb4c32ea10e917e5daac3710c64981aebdb66d64      Israel strikes Iran by January 31, 2026?     $7,579.80  $-7,484.15
+    Big.Chungus 0x06dcaa14f57d8a0573f5dc5940565e6de667af59          US strikes Iran by January 31, 2026?     $5,362.87   $1,882.51
+ hereticprayers 0x4ecbdd54b9a20d1b74597f150d1457acb4ec514c          US strikes Iran by January 16, 2026?     $2,170.00   $1,330.00
+ hereticprayers 0x4ecbdd54b9a20d1b74597f150d1457acb4ec514c          US strikes Iran by January 31, 2026?     $9,464.00     $936.00
+      Omaridiup 0x9758ac8b13fba9130a5e3b0df76d20867e7b536d Khamenei out as Supreme Leader of Iran by Jun     $2,547.32     $344.94
+      Omaridiup 0x9758ac8b13fba9130a5e3b0df76d20867e7b536d          US strikes Iran by January 31, 2026?     $4,540.93    $-286.33
+      Omaridiup 0x9758ac8b13fba9130a5e3b0df76d20867e7b536d          US strikes Iran by January 26, 2026?     $4,180.58  $-1,219.63
+      Omaridiup 0x9758ac8b13fba9130a5e3b0df76d20867e7b536d          US strikes Iran by January 23, 2026?     $3,274.57  $-1,587.63
+      Omaridiup 0x9758ac8b13fba9130a5e3b0df76d20867e7b536d     Will the Iranian regime fall before July?     $4,233.07  $-3,678.46
+0x74B4F9447B14b 0x74b4f9447b14b12308963fc048ae363eb0756bea          US strikes Iran by January 31, 2026?    $14,649.89   $1,350.11
+0x74B4F9447B14b 0x74b4f9447b14b12308963fc048ae363eb0756bea          US strikes Iran by January 29, 2026?    $33,461.50     $738.24
+0x74B4F9447B14b 0x74b4f9447b14b12308963fc048ae363eb0756bea          US strikes Iran by January 30, 2026?    $11,505.53     $523.91
+0x74B4F9447B14b 0x74b4f9447b14b12308963fc048ae363eb0756bea Will the US next strike Iran on January 30, 2     $9,675.88     $414.01
+0x74B4F9447B14b 0x74b4f9447b14b12308963fc048ae363eb0756bea          US strikes Iran by January 23, 2026?     $9,485.05     $412.78
+0x74B4F9447B14b 0x74b4f9447b14b12308963fc048ae363eb0756bea          US strikes Iran by January 26, 2026?     $6,791.98     $208.01
+0x74B4F9447B14b 0x74b4f9447b14b12308963fc048ae363eb0756bea Will the US next strike Iran on January 29, 2     $6,366.09     $133.61
+0x74B4F9447B14b 0x74b4f9447b14b12308963fc048ae363eb0756bea Will the US next strike Iran on January 25, 2     $4,900.00     $100.00
+0x74B4F9447B14b 0x74b4f9447b14b12308963fc048ae363eb0756bea Will the US next strike Iran on January 27, 2     $2,924.99      $75.00
+0x74B4F9447B14b 0x74b4f9447b14b12308963fc048ae363eb0756bea          US strikes Iran by January 28, 2026?     $9,930.00      $70.00
+        Will143 0xa8af4c7923857533b687df9bf02115156e3a325e Khamenei out as Supreme Leader of Iran in 202    $33,104.78   $1,738.00
+        Will143 0xa8af4c7923857533b687df9bf02115156e3a325e            US strikes Iran by March 31, 2026?     $7,640.90   $1,478.43
+        Will143 0xa8af4c7923857533b687df9bf02115156e3a325e          US strikes Iran by January 14, 2026?    $31,096.79   $1,269.04
+        Will143 0xa8af4c7923857533b687df9bf02115156e3a325e          US strikes Iran by January 15, 2026?     $5,040.50   $1,125.76
+0x9642bD30D320C 0x9642bd30d320cad7878f642566f9f5b91fc9d2ab      Israel strikes Iran by January 31, 2026?     $2,620.97   $2,662.27
+          Mecky 0xa82b0e89cf734e2fa70cbd52ca65c77d64595220          US strikes Iran by January 14, 2026?    $49,566.58   $4,656.91
+          Mecky 0xa82b0e89cf734e2fa70cbd52ca65c77d64595220              Israel strikes Iran before 2026?    $21,100.51   $3,005.58
+          Mecky 0xa82b0e89cf734e2fa70cbd52ca65c77d64595220            Israel strikes Iran by October 31?    $14,524.04   $1,102.10
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by February 5, 2026?     $6,181.96   $1,043.12
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by February 1, 2026?    $41,177.76     $999.00
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156         US strikes Iran by February 28, 2026?    $27,706.78     $853.58
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by January 31, 2026?    $32,124.90     $591.24
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156            US strikes Iran by March 31, 2026?    $24,838.96     $493.58
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by February 4, 2026?     $4,553.94     $470.75
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by February 6, 2026?    $21,877.58     $411.50
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by January 30, 2026?    $25,456.00     $362.75
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156             US strikes Iran by June 30, 2026?    $22,733.33     $151.49
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by January 23, 2026?     $2,565.60      $19.86
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by January 17, 2026?     $2,190.04      $19.30
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by February 2, 2026?    $12,424.68     $-23.79
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by February 6, 2026?     $8,156.18    $-104.47
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156            US strikes Iran by March 31, 2026?    $10,238.49    $-129.45
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156         US strikes Iran by February 13, 2026?     $7,597.66    $-277.30
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by February 1, 2026?     $2,790.27    $-470.92
+     newnewuser 0x1dd197fa8bb4d6887ffecf89b75171aea7d7a156          US strikes Iran by February 3, 2026?     $5,711.22  $-1,101.10
+       botopian 0x6291edb6079eb78d52814340fdf748a2d279cc47 Will US or Israel strike Iran by January 31,      $2,154.32     $583.90
+     rocky42022 0x08ceded238219b4b3fff04e00a4778d839d4f301          US strikes Iran by January 31, 2026?     $6,042.83     $632.80
+ jackofallpumps 0x9ae47b40bf44375b57b4dcfce129e05b2ad3bdfe   Will the Iranian regime fall by January 31?     $2,656.25  $-1,230.23
+        slight- 0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4  US military action against Iran by Saturday?    $10,478.21  $96,592.41
+        slight- 0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4 Khamenei out as Supreme Leader of Iran in 202   $158,883.24  $72,418.93
+        slight- 0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4  US military action against Iran before July?   $206,856.86  $59,690.24
+    TheBigBlind 0x34d27af7413310a83ee83566ecd5a193e63c75a8 Khamenei out as Supreme Leader of Iran by Jun    $18,987.50   $9,017.92
+    TheBigBlind 0x34d27af7413310a83ee83566ecd5a193e63c75a8  US military action against Iran before July?     $3,291.81  $-3,291.81
+    TheBigBlind 0x34d27af7413310a83ee83566ecd5a193e63c75a8 US military action against Iran before August     $3,806.88  $-3,806.88
+    TheBigBlind 0x34d27af7413310a83ee83566ecd5a193e63c75a8 Khamenei out as Supreme Leader of Iran by Jul     $8,253.96  $-8,177.10
+        Pokadur 0xd55c1a932c95ab20edfe23d359244dc55e38935d      Israel strikes Iran by January 31, 2026?    $12,799.97   $5,968.26
+        Pokadur 0xd55c1a932c95ab20edfe23d359244dc55e38935d  Iran agrees to end enrichment of uranium by      $2,500.00     $-34.24
+ireadtoomuchnew 0x3da842c722f7b6b429b5e0ff4dc6a4da065b8262          US strikes Iran by January 18, 2026?    $15,625.04  $-8,495.77
+   BaghdadDaddy 0x456a95ae90da8e5905e767afb1dbf86716a1395b   Will the Iranian regime fall by January 31?     $3,277.06     $114.00
+   BaghdadDaddy 0x456a95ae90da8e5905e767afb1dbf86716a1395b      Israel strikes Iran by January 31, 2026?     $2,499.99    $-408.67
+   BaghdadDaddy 0x456a95ae90da8e5905e767afb1dbf86716a1395b Khamenei out as Supreme Leader of Iran by Jan     $8,599.86    $-755.18
+   BaghdadDaddy 0x456a95ae90da8e5905e767afb1dbf86716a1395b           Will Khamenei leave Iran by Jan 31?     $6,197.88  $-4,681.58
+           ebxx 0x46b299188c0cd2c8e525628c32f64b3af76e0ce0          US strikes Iran by January 14, 2026?     $4,819.39   $3,973.94
+           ebxx 0x46b299188c0cd2c8e525628c32f64b3af76e0ce0          US strikes Iran by January 24, 2026?     $3,402.34  $-3,402.34
+           ebxx 0x46b299188c0cd2c8e525628c32f64b3af76e0ce0          US strikes Iran by January 23, 2026?     $5,961.83  $-6,013.08
+       ToadLord 0xa3df2a941dfd47005aaa4942e128ac37312b6f87        Another Iran strike on Israel in 2024?    $15,336.55 $-11,893.12
+       ToadLord 0xa3df2a941dfd47005aaa4942e128ac37312b6f87        Iran strike on Israel before December?    $21,219.60 $-21,210.75
+    Treadmilled 0xf4baccff188321440a1ed01a5d5fd89c3e1f5933 Khamenei out as Supreme Leader of Iran in 202    $12,050.67   $6,989.38
+    Treadmilled 0xf4baccff188321440a1ed01a5d5fd89c3e1f5933         Israel x Iran ceasefire before July?    $549,373.01   $2,973.39
+0x4128Be7113DBc 0x4128be7113dbca57dd75e7cd2cd508dd9feddc3c Khamenei out as Supreme Leader of Iran by Jan    $14,233.41   $9,282.03
+0x4128Be7113DBc 0x4128be7113dbca57dd75e7cd2cd508dd9feddc3c          US strikes Iran by January 23, 2026?     $7,457.11     $183.09
+          sb911 0xca6e9879b0a83eb471f974e159f2483c08b546f2 Khamenei out as Supreme Leader of Iran by Jun     $7,856.64   $1,771.75
+0x2E5C25D8dfbc5 0x2e5c25d8dfbc5de5eba626f28ad5ed7088a36e0d         US strikes Iran by February 28, 2026?     $3,943.98     $602.47
+         kentaa 0xe07a4a3c177f8e81f990ce5a843b5fba36146adb  US military action against Iran before July?    $39,804.26  $31,113.44
+         kentaa 0xe07a4a3c177f8e81f990ce5a843b5fba36146adb          US strikes Iran by January 15, 2026?     $8,308.02  $-3,777.26
+         kentaa 0xe07a4a3c177f8e81f990ce5a843b5fba36146adb Will US or Israel strike Iran by January 31,     $10,406.16  $-4,502.99
+         kentaa 0xe07a4a3c177f8e81f990ce5a843b5fba36146adb Another US military action against Iran by Mo     $9,699.90  $-8,413.30
+         kentaa 0xe07a4a3c177f8e81f990ce5a843b5fba36146adb          US strikes Iran by January 18, 2026?    $14,199.95 $-12,013.05
+         kentaa 0xe07a4a3c177f8e81f990ce5a843b5fba36146adb          US strikes Iran by January 17, 2026?    $18,847.68 $-16,890.79
+         kentaa 0xe07a4a3c177f8e81f990ce5a843b5fba36146adb          US strikes Iran by January 16, 2026?    $32,334.27 $-29,699.99
+         kentaa 0xe07a4a3c177f8e81f990ce5a843b5fba36146adb Will Iran close the Strait of Hormuz before J    $29,999.94 $-29,999.94
+   TheQuietRisk 0x0a854897a06d4999e5b2dde5693609f1428ffe9d  US military action against Iran before July?    $50,069.93  $28,626.15
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a      Israel strikes Iran by January 31, 2026?   $191,147.72  $86,931.84
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a Israel military response against Iran in Octo    $42,642.59  $51,080.48
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a Israel military response against Iran by Frid    $12,803.75  $39,353.00
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a          US strikes Iran by January 14, 2026?    $72,223.84  $13,793.27
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a Israel x Iran ceasefire broken by December 31    $29,436.56  $13,441.19
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a    No Israel strike Iran on by Sunday Oct 27?     $2,012.69   $8,872.86
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a Khamenei out as Supreme Leader of Iran by Jan    $37,085.68   $8,595.34
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a        Another Iran strike on Israel in 2024?     $3,733.37   $6,704.43
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a        Iran strike on Israel before December?     $7,125.47   $6,092.37
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a Israel military response against Iran by Frid    $15,043.32   $5,666.10
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a      Israel strikes Iran by January 23, 2026?    $12,213.32   $3,078.25
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a               Iran strike on Israel by Nov 8?     $9,168.20   $2,280.77
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a      Israel strikes Iran by January 16, 2026?    $11,466.25   $1,663.65
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a Israel military response against Iran by Sund     $6,799.98   $1,461.91
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a     Another Iran strike on Israel in October?     $8,714.04   $1,437.61
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a            Will Israel strike Iran on Friday?     $4,400.00     $600.00
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a          Will Israel strike Iran on Thursday?     $4,416.00     $184.00
+      Magamyman 0x4dfd481c16d9995b809780fd8a9808e8689f6e4a     Will the Iranian regime fall before 2027?     $2,993.44     $110.02
+0x878F74CF4EDbA 0x878f74cf4edba47579ad65b5e53a0e4612401755          US strikes Iran by January 23, 2026?     $3,199.55  $-2,209.57
+0x5Ee107a7B954E 0x5ee107a7b954e0f5b125fe7e470d05bb6fe39bc3      Israel strikes Iran by January 31, 2026?     $2,292.99    $-741.71
+0xaeC63Dad7d5F2 0xaec63dad7d5f2088d0151913e161fe819706b7e5      Israel strikes Iran by January 31, 2026?     $4,000.00      $97.30
+  Yellow.holder 0xbaed87ea203393c9cc796b5c734e7ec77f07fd99          US strikes Iran by January 16, 2026?     $3,996.55      $67.93
+  Yellow.holder 0xbaed87ea203393c9cc796b5c734e7ec77f07fd99          US strikes Iran by January 17, 2026?     $4,714.43      $57.26
+  Yellow.holder 0xbaed87ea203393c9cc796b5c734e7ec77f07fd99          US strikes Iran by January 31, 2026?     $6,837.49      $-6.52
+  Yellow.holder 0xbaed87ea203393c9cc796b5c734e7ec77f07fd99          US strikes Iran by January 18, 2026?    $14,480.08    $-145.91
+  Yellow.holder 0xbaed87ea203393c9cc796b5c734e7ec77f07fd99          US strikes Iran by January 23, 2026?     $4,104.77  $-1,240.88
+  Yellow.holder 0xbaed87ea203393c9cc796b5c734e7ec77f07fd99            US strikes Iran by March 31, 2026?     $6,063.06  $-1,348.63
+  Yellow.holder 0xbaed87ea203393c9cc796b5c734e7ec77f07fd99         US strikes Iran by February 13, 2026?     $3,999.85  $-2,934.24
+           Anon 0xc0fb92d126e4a0a4779c8b5590f2700cac30d4bb          US strikes Iran by January 24, 2026?     $2,122.18  $-2,122.18
+         Roytou 0xc9a3c064106c5a66d31b3e0fe5fa3b59491e5f96          US strikes Iran by January 23, 2026?     $2,422.42   $1,195.44
+      ULYSSES18 0x9ef582748baf671ee716075658b870ae747c5d4f Will the US not strike Iran by January 31, 20    $25,262.47   $2,550.05
+      ULYSSES18 0x9ef582748baf671ee716075658b870ae747c5d4f Israel nuclear weapon use against Iran by Jan   $123,230.13     $778.64
+      ULYSSES18 0x9ef582748baf671ee716075658b870ae747c5d4f          US strikes Iran by January 30, 2026?     $5,242.62     $365.79
+      ULYSSES18 0x9ef582748baf671ee716075658b870ae747c5d4f Will the US next strike Iran on January 31, 2     $3,609.50     $206.38
+      ULYSSES18 0x9ef582748baf671ee716075658b870ae747c5d4f Will the US next strike Iran on February 1, 2     $3,681.83     $143.69
+      ULYSSES18 0x9ef582748baf671ee716075658b870ae747c5d4f           Will Khamenei leave Iran by Friday?    $14,141.05      $66.01
+     Aaaaa12346 0x030a01fff8762c0747b6dbc589b28ee6cea8acfc Israel military response against Iran in Octo     $3,645.40   $3,823.39
+     Aaaaa12346 0x030a01fff8762c0747b6dbc589b28ee6cea8acfc        Israel strikes Iranian oil in October?     $4,003.98   $1,295.69
+        Niki019 0xc53b7c3d88eadac6bf559e765cd858b3c4a37049          US strikes Iran by January 16, 2026?     $2,999.99  $-1,776.96
+        Niki019 0xc53b7c3d88eadac6bf559e765cd858b3c4a37049      Israel strikes Iran by January 31, 2026?     $5,000.00  $-3,421.36
+    Bigdondadda 0x1504eb4be96a50507583ebf24ffbe01a97a8434e          US strikes Iran by February 6, 2026?     $2,486.58    $-427.84
+   AlexCimmeria 0x21c7435f543b763dd65a594a08928bc80d81191a  US military action against Iran before July?     $3,000.00   $5,656.08
+           Rk11 0xa6b0d068df24fb7da842934bf682e2285738881d  US military action against Iran before July?     $2,997.88   $6,665.17
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c      Israel strikes Iran by January 31, 2026?    $22,253.42   $8,454.11
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c Khamenei out as Supreme Leader of Iran in 202    $19,645.11   $7,738.68
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c          US strikes Iran by January 16, 2026?    $27,967.71   $5,697.72
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c          US strikes Iran by January 31, 2026?    $36,975.38   $5,315.81
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c Khamenei out as Supreme Leader of Iran by Feb    $92,624.01   $5,004.85
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c             US strikes Iran by June 30, 2026?     $6,740.31   $4,436.58
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c          US strikes Iran by January 23, 2026?     $9,821.96   $4,048.31
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c            US strikes Iran by March 31, 2026?    $19,508.91   $2,753.25
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c Khamenei out as Supreme Leader of Iran by Mar    $70,397.53   $1,779.10
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c Khamenei out as Supreme Leader of Iran by Jun    $14,462.64   $1,746.38
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c         US strikes Iran by February 28, 2026?    $14,706.61     $747.79
+     humanbeans 0x6d7776a0f954be1a7c975a1e8244de6268f7b72c            US strikes Iran by March 31, 2026?     $2,716.80     $370.47
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee Another Israeli military action against Iran     $19,513.61  $14,523.15
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee Khamenei out as Supreme Leader of Iran by Jan    $55,887.10  $12,448.24
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee Khamenei out as Supreme Leader of Iran in 202    $33,326.43   $5,708.32
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee  US military action against Iran before July?     $6,041.18   $5,417.42
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee      Israel strikes Iran by January 31, 2026?     $6,699.88   $3,299.94
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee          US strikes Iran by January 15, 2026?     $8,188.92   $3,283.68
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee Will Iran close the Strait of Hormuz before J    $87,631.06   $3,263.29
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee Will Iran close the Strait of Hormuz in 2025?    $13,085.81   $2,959.88
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee              Iran strike on Israel by Friday?     $8,010.24   $2,618.07
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee           Will Khamenei leave Iran by Friday?    $73,999.40   $2,566.25
+        polywog 0xf0d9af9effd0b4a039899901ba19a05ea1a3e4ee           Will Khamenei leave Iran by Jan 31?     $8,700.83   $2,059.44
+   Skoobidoobnj 0xfe6eee00d36717359578ddb4d6e091d56bc9074e  US military action against Iran by Saturday?     $8,982.72  $80,222.68
+   Skoobidoobnj 0xfe6eee00d36717359578ddb4d6e091d56bc9074e    US military action against Iran by Sunday?     $5,999.92  $24,343.49
+   Skoobidoobnj 0xfe6eee00d36717359578ddb4d6e091d56bc9074e Israel military action against Iran by Friday     $2,362.92   $8,205.45
+     BOOOOOMMMM 0xfd66d7ed45d7962ad009e669cdaec9319e38fb6d  US military action against Iran by Saturday?     $8,107.27  $94,806.98
+     BOOOOOMMMM 0xfd66d7ed45d7962ad009e669cdaec9319e38fb6d    US military action against Iran by Sunday?     $5,636.81   $6,324.93
+          OAK86 0x362cbd3c72ffcaa4671121eef5d333e5a32539db          US strikes Iran by January 15, 2026?     $2,076.46    $-918.03
+          OAK86 0x362cbd3c72ffcaa4671121eef5d333e5a32539db      Israel strikes Iran by January 16, 2026?     $3,384.83  $-1,247.62
+          OAK86 0x362cbd3c72ffcaa4671121eef5d333e5a32539db Khamenei out as Supreme Leader of Iran by Jan     $7,968.36  $-4,284.71
+   redfoxbunion 0x38692cead875c0cd862052efbff8f6add7310e3c          US strikes Iran by January 15, 2026?     $3,000.00    $-486.55
+         Kettle 0xb4f2310271b208f35b543bde10522db44cf67851          US strikes Iran by January 17, 2026?    $12,873.23   $5,923.35
+         Kettle 0xb4f2310271b208f35b543bde10522db44cf67851 Will Iran close the Strait of Hormuz before J    $22,667.11   $2,692.62
+         Kettle 0xb4f2310271b208f35b543bde10522db44cf67851         US strikes Iran by February 28, 2026?     $4,600.00   $2,199.98
+         Kettle 0xb4f2310271b208f35b543bde10522db44cf67851          US strikes Iran by January 26, 2026?     $7,126.23   $1,869.57
+         Kettle 0xb4f2310271b208f35b543bde10522db44cf67851      Israel strikes Iran by January 16, 2026?     $7,439.63   $1,750.01
+         Kettle 0xb4f2310271b208f35b543bde10522db44cf67851          US strikes Iran by January 23, 2026?    $23,005.47     $988.32
+         Kettle 0xb4f2310271b208f35b543bde10522db44cf67851      Israel strikes Iran by January 15, 2026?     $4,416.66     $697.99
+         Oddsie 0xb27352d529c62e9167ce96a6cd20e99d51efaa63 Israel x Iran ceasefire broken by September 3     $2,067.93  $-1,415.41
+         Oddsie 0xb27352d529c62e9167ce96a6cd20e99d51efaa63  Israel x Iran ceasefire broken by August 31?     $2,079.76  $-1,831.29
+         Oddsie 0xb27352d529c62e9167ce96a6cd20e99d51efaa63          US strikes Iran by January 13, 2026?     $2,163.72  $-2,163.72
+  evilangel1337 0x04d1972baf48fca5ac2b8391bebac9bc3c9da4fb  US military action against Iran before July?     $5,000.00   $3,117.79
+  evilangel1337 0x04d1972baf48fca5ac2b8391bebac9bc3c9da4fb          US strikes Iran by January 31, 2026?     $2,999.99  $-2,063.41
+natliortunimugh 0xbfe7fd2d2c74afd251d4a400761bf4e075210d16          US strikes Iran by January 14, 2026?    $19,616.28  $-4,811.35
+      Fiskantes 0x612a7b083170a5e0568839cd179e0c2a0524fee9  US military action against Iran before July?     $5,944.73  $10,240.04
+      marketboy 0x128744a38772e44b8c08bea93e188182f65fe491              Iran strike on Israel by Friday?     $4,011.89     $253.48
+      marketboy 0x128744a38772e44b8c08bea93e188182f65fe491            US strikes Iran by March 31, 2026?     $3,885.29      $52.38
+0x5Cb68b3dE45b0 0x5cb68b3de45b05d2cd8b3120f931066276e576e0          US strikes Iran by January 16, 2026?     $3,513.84  $-2,127.18
+0x5Cb68b3dE45b0 0x5cb68b3de45b05d2cd8b3120f931066276e576e0          US strikes Iran by January 17, 2026?     $4,112.34  $-2,893.25
+          ddous 0x0b9c60beaf4bcbba20e127c660deacc61078dee4          US strikes Iran by January 16, 2026?     $3,557.15    $-479.85
+       smartttt 0xbca17b0d255c88c972d859a76676e43432de7181 Will France, UK or Germany strike Iran by Jan     $2,179.52      $91.48
+  HedgeOfAHedge 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d      Israel strikes Iran by January 31, 2026?    $11,518.41   $5,729.30
+  HedgeOfAHedge 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d          US strikes Iran by January 14, 2026?    $13,273.09   $2,502.91
+  HedgeOfAHedge 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d          US strikes Iran by January 31, 2026?    $94,614.13   $2,217.43
+  HedgeOfAHedge 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d          US strikes Iran by January 11, 2026?     $9,069.98     $779.99
+  HedgeOfAHedge 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d          US strikes Iran by January 23, 2026?    $11,676.24     $402.37
+  HedgeOfAHedge 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d Khamenei out as Supreme Leader of Iran by Mar     $8,372.57     $161.25
+  HedgeOfAHedge 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d Will the US next strike Iran on January 26, 2     $2,850.00     $104.83
+  HedgeOfAHedge 0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d Will the US next strike Iran on January 27, 2     $2,900.99      $93.00
+         Zyzzly 0xd6bcce8dd7506176c9d948507aa1829ee1b08613          US strikes Iran by January 14, 2026?     $2,012.25     $194.95
+       Amrosein 0x706ccabb8023add7fe4e773aaaab812eb2d6a94b Will US or Israel strike Iran by January 31,      $3,999.98    $-844.08
+          bccbl 0x0e19858c2a8deaa569205b7a72ebe60365501061          US strikes Iran by January 31, 2026?    $17,111.09   $1,379.65
+          bccbl 0x0e19858c2a8deaa569205b7a72ebe60365501061          US strikes Iran by January 14, 2026?     $5,500.00     $697.19
+          bccbl 0x0e19858c2a8deaa569205b7a72ebe60365501061          US strikes Iran by January 16, 2026?    $12,222.41     $281.22
+          bccbl 0x0e19858c2a8deaa569205b7a72ebe60365501061                Iran strike on Israel in June?    $19,499.99     $262.89
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65 Khamenei out as Supreme Leader of Iran by Jan    $92,593.57   $4,071.35
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65          US strikes Iran by January 15, 2026?    $13,706.03   $2,395.60
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65          US strikes Iran by January 14, 2026?    $16,509.60   $2,381.62
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65          US strikes Iran by January 16, 2026?    $20,819.53   $2,332.00
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65          US strikes Iran by January 31, 2026?    $74,165.81   $1,387.77
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65          US strikes Iran by January 11, 2026?    $17,480.21   $1,325.89
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65   Internet access restored in Iran by Friday?     $2,243.27   $1,299.89
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65   Internet access restored in Iran by Friday?     $7,170.41   $1,254.34
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65                 Will the US strike Iran next?     $8,435.93   $1,216.73
+       Huludubu 0xe7387473b067235436884d16799777cf279edf65          US strikes Iran by February 1, 2026?    $13,044.28   $1,195.45
+          Pytus 0x1fa35bd1435def4701e626b85c54370e8952da4a Khamenei out as Supreme Leader of Iran by Mar     $4,918.75   $1,889.75
+          Pytus 0x1fa35bd1435def4701e626b85c54370e8952da4a Khamenei out as Supreme Leader of Iran by Jun     $2,367.00   $1,090.89
+          Pytus 0x1fa35bd1435def4701e626b85c54370e8952da4a      Israel strikes Iran by January 31, 2026?     $3,944.01    $-511.00
+          Pytus 0x1fa35bd1435def4701e626b85c54370e8952da4a         US strikes Iran by February 13, 2026?    $13,197.90  $-9,943.51
+          wds42 0x0a26054fe174697bf6be759c4b600fdb830d1851     Another Iran strike on Israel in October?     $7,903.87   $4,576.63
+          wds42 0x0a26054fe174697bf6be759c4b600fdb830d1851 Will Iran close the Strait of Hormuz before J     $8,679.96   $4,038.42
+          wds42 0x0a26054fe174697bf6be759c4b600fdb830d1851 Israel military response against Iran by Frid     $2,149.99   $2,848.47
+          wds42 0x0a26054fe174697bf6be759c4b600fdb830d1851        Iran strike on Israel before December?    $11,508.22   $2,582.42
+          wds42 0x0a26054fe174697bf6be759c4b600fdb830d1851        Israel strikes Iranian oil in October?     $4,698.30   $2,246.40
+ImHereForTheRew 0x3a8651c42ac19aa3e3141531a298abc72f51dea8          US strikes Iran by January 31, 2026?    $18,431.56   $1,661.22
+ImHereForTheRew 0x3a8651c42ac19aa3e3141531a298abc72f51dea8          US strikes Iran by February 6, 2026?     $2,252.32   $1,232.92
+ImHereForTheRew 0x3a8651c42ac19aa3e3141531a298abc72f51dea8 Khamenei out as Supreme Leader of Iran in 202    $30,955.09     $944.69
+ImHereForTheRew 0x3a8651c42ac19aa3e3141531a298abc72f51dea8 Will US or Israel strike Iran by January 31,     $29,815.64     $837.41
+      big-short 0x63c652270a37e53a170303b6b264a2aa835743a5          US strikes Iran by January 31, 2026?     $5,181.66     $666.38
+      big-short 0x63c652270a37e53a170303b6b264a2aa835743a5          US strikes Iran by January 23, 2026?     $5,060.78     $439.22
+      big-short 0x63c652270a37e53a170303b6b264a2aa835743a5          US strikes Iran by January 13, 2026?     $2,417.88     $285.44
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35 Khamenei out as Supreme Leader of Iran by Jan    $18,566.70 $170,016.99
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35          US strikes Iran by January 31, 2026?    $25,628.92 $130,577.13
+     ScottyNooo 0xbacd00c9080a82ded56f504ee8810af732b0ab35          US strikes Iran by January 14, 2026?     $2,542.60  $85,363.48
+ HotSulphurMAGA 0x566d32ba7a326f1a1bb0b7d3555215f14421d58f             US-Iran nuclear deal before July?     $2,408.94     $289.47
+  Leviathan1832 0xedc2834124c0465fb2ccbf239896ef65f975ad9f          US strikes Iran by January 15, 2026?     $7,997.81   $1,988.05
+0x79a009b7C0336 0xfacd5eb6566d469f71fb42415177c74eb27d9109 Khamenei out as Supreme Leader of Iran by Jan    $15,709.87   $1,290.08
+0x79a009b7C0336 0xfacd5eb6566d469f71fb42415177c74eb27d9109   Will the Iranian regime fall by January 31?    $20,380.11     $834.98
+0x79a009b7C0336 0xfacd5eb6566d469f71fb42415177c74eb27d9109 Khamenei out as Supreme Leader of Iran in 202     $2,400.00     $591.00
+0x79a009b7C0336 0xfacd5eb6566d469f71fb42415177c74eb27d9109      Will the Iranian regime fall by June 30?     $3,100.00     $450.00
+0x79a009b7C0336 0xfacd5eb6566d469f71fb42415177c74eb27d9109 Will France, UK or Germany strike Iran by Jan    $12,407.87     $380.22
+testiclepulveri 0x7db2ee2b58c0eb9dc908d0b261852a37002c3ce5 Israel x Iran ceasefire broken by March 31, 2     $3,703.71   $1,062.50
+         Shinzo 0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d      Israel strikes Iran by January 31, 2026?    $80,665.33   $1,036.12
+          11122 0x011f2d377e56119fb09196dffb0948ae55711122     Will the Iranian regime fall by March 31?     $8,522.49  $28,128.77
+     pipishrimp 0xd3f36240e3f5dc055b97edce953784efcf42c8d5          US strikes Iran by January 31, 2026?     $4,205.94     $627.65
+    Selloutlife 0xd31cc5d6e12130f2a03d3def1acb4e52fe127424 Odds of Khamenei out by January 31 over 30% o     $2,184.38     $284.99
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca           Will Khamenei leave Iran by Jan 31?    $20,483.75   $1,152.77
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca   Will the Iranian regime fall by January 31?    $45,976.67   $1,014.65
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca Khamenei out as Supreme Leader of Iran by Jan     $9,498.77     $882.53
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca Will France, UK or Germany strike Iran by Jan    $24,324.38     $675.52
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca          US strikes Iran by January 13, 2026?     $5,569.81     $429.97
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca          US strikes Iran by January 11, 2026?     $7,084.59     $415.26
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca          US strikes Iran by January 14, 2026?     $4,359.94     $400.00
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca          US strikes Iran by January 23, 2026?    $11,243.91     $389.20
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca Khamenei out as Supreme Leader of Iran in 202     $2,610.00     $296.00
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca          US strikes Iran by January 12, 2026?     $3,784.57     $214.99
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca           Will Khamenei leave Iran by Jan 16?     $5,744.92     $211.88
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca           Will Khamenei leave Iran by Friday?     $7,758.82     $208.35
+          kevtp 0xdc4b06981e74fe11585438eb40f10bd79f43dbca         Will the Iranian regime fall in 2025?     $9,370.29     $136.75
+        eastpak 0x06ac70013cd0c7992ec830ad5df9f7f66d5b79ec             US-Iran nuclear deal before July?    $15,781.16   $4,774.53
+        eastpak 0x06ac70013cd0c7992ec830ad5df9f7f66d5b79ec          US strikes Iran by January 14, 2026?     $4,000.00   $2,764.31
+        eastpak 0x06ac70013cd0c7992ec830ad5df9f7f66d5b79ec          US strikes Iran by January 17, 2026?     $3,637.13   $2,743.80
+        eastpak 0x06ac70013cd0c7992ec830ad5df9f7f66d5b79ec          US strikes Iran by January 16, 2026?     $7,595.43   $2,292.15
+        eastpak 0x06ac70013cd0c7992ec830ad5df9f7f66d5b79ec          US strikes Iran by January 18, 2026?     $2,342.49   $1,335.17
+        eastpak 0x06ac70013cd0c7992ec830ad5df9f7f66d5b79ec          US strikes Iran by January 31, 2026?    $16,831.01   $1,187.49
+        eastpak 0x06ac70013cd0c7992ec830ad5df9f7f66d5b79ec Khamenei out as Supreme Leader of Iran by Jun     $5,044.03   $1,026.39
+0x22221ae092DBe 0x22221ae092dbe8ae5e2502360100fa328b0e3f39          US strikes Iran by January 31, 2026?     $8,440.00   $1,550.08
+0x22221ae092DBe 0x22221ae092dbe8ae5e2502360100fa328b0e3f39          US strikes Iran by January 14, 2026?     $5,163.57     $430.78
+0x22221ae092DBe 0x22221ae092dbe8ae5e2502360100fa328b0e3f39          US strikes Iran by January 16, 2026?    $11,916.12     $371.66
+0x22221ae092DBe 0x22221ae092dbe8ae5e2502360100fa328b0e3f39          US strikes Iran by January 15, 2026?     $5,299.98     $368.95
+0x22221ae092DBe 0x22221ae092dbe8ae5e2502360100fa328b0e3f39 Will the US next strike Iran on January 24, 2     $6,722.47     $270.80
+0x22221ae092DBe 0x22221ae092dbe8ae5e2502360100fa328b0e3f39          US strikes Iran by January 13, 2026?     $3,919.99     $263.59
+0x22221ae092DBe 0x22221ae092dbe8ae5e2502360100fa328b0e3f39          US strikes Iran by January 23, 2026?     $2,561.19     $231.75
+0x22221ae092DBe 0x22221ae092dbe8ae5e2502360100fa328b0e3f39          US strikes Iran by January 25, 2026?     $3,464.91      $96.91
+0x22221ae092DBe 0x22221ae092dbe8ae5e2502360100fa328b0e3f39          US strikes Iran by January 31, 2026?     $8,053.27  $-4,117.51
+    Qualitative 0x0f863d92dd2b960e3eb6a23a35fd92a91981404e Khamenei out as Supreme Leader of Iran by Jan    $25,125.86   $4,383.77
+    Qualitative 0x0f863d92dd2b960e3eb6a23a35fd92a91981404e          US strikes Iran by January 31, 2026?    $10,519.99   $3,399.40
+       vanities 0xad529df14c293d77984a0137990a1441b25211ac      Israel strikes Iran by January 16, 2026?     $2,081.81   $1,052.89
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318          US strikes Iran by January 26, 2026?    $28,482.98   $8,493.29
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318          US strikes Iran by January 23, 2026?    $11,335.69   $4,459.65
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318 Will the US next strike Iran on January 25, 2    $24,711.63   $4,298.36
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318 Will the US next strike Iran on January 26, 2    $18,957.35   $3,751.09
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318 Will the US next strike Iran on January 23, 2    $29,030.17   $3,153.92
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318 Will the US next strike Iran on January 13, 2     $4,971.05   $2,644.04
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318 Will the US next strike Iran on January 22, 2    $11,888.14   $2,436.36
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318 Will the US next strike Iran on January 14, 2    $15,281.05   $2,157.40
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318          US strikes Iran by January 15, 2026?     $4,412.29   $2,111.40
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318 Will the US next strike Iran on January 15, 2    $14,742.32   $2,105.31
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318 Will the US next strike Iran on January 12, 2     $3,750.00   $1,972.57
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318 Will the US next strike Iran on January 24, 2    $25,863.10   $1,905.70
+      balthazar 0x5a218c7ad04135830a45c41aaed7294df7809318 Will the US next strike Iran on January 29, 2     $3,993.16   $1,856.18
+         Pulser 0x6a8328b1ae11569f7b27600073558879885e4c59 Iran ballistic missile strike on Israel by Fr     $3,142.23   $1,880.32
+         Pulser 0x6a8328b1ae11569f7b27600073558879885e4c59  US military action against Iran before July?    $10,047.09   $1,241.32
+         Pulser 0x6a8328b1ae11569f7b27600073558879885e4c59                            Iran Nuke in 2025?    $26,200.23   $1,177.73
+         Pulser 0x6a8328b1ae11569f7b27600073558879885e4c59 Israel military action against Iran before Ju     $5,579.57   $1,153.90
+         Pulser 0x6a8328b1ae11569f7b27600073558879885e4c59  US military action against Iran before July?    $10,458.27   $1,085.74
+         Pulser 0x6a8328b1ae11569f7b27600073558879885e4c59             Israel strike on Iran on June 24?     $8,727.16     $874.82
+         Pulser 0x6a8328b1ae11569f7b27600073558879885e4c59 Israel military action against Iran before Ju     $3,000.69     $687.52
+         Pulser 0x6a8328b1ae11569f7b27600073558879885e4c59 Will Iran close the Strait of Hormuz before J     $7,139.42     $592.92
+     classified 0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8          US strikes Iran by January 31, 2026?    $10,277.73   $7,738.95
+     classified 0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8   Will the Iranian regime fall by January 31?     $6,861.93   $6,373.98
+     classified 0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8     Will the Iranian regime fall by March 31?    $49,830.36   $5,412.23
+     classified 0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8 Khamenei out as Supreme Leader of Iran by Jan     $2,288.20   $4,572.06
+     classified 0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8          US strikes Iran by January 23, 2026?     $4,785.51   $3,283.47
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by January 31, 2026?   $118,561.56   $9,770.29
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by January 26, 2026?    $48,766.95   $6,655.13
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by January 31, 2026?     $3,873.68   $1,802.01
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by January 30, 2026?     $2,720.85   $1,423.94
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7                 Will the US strike Iran next?     $6,440.76   $1,274.51
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by January 25, 2026?     $9,949.66   $1,085.97
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7 Will the US next strike Iran on January 24, 2    $10,793.83     $558.38
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by January 29, 2026?    $30,820.60     $555.36
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by January 24, 2026?    $14,895.95     $159.05
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7 Will the US next strike Iran on January 23, 2     $2,301.71     $114.42
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by January 28, 2026?     $2,474.41      $72.89
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by January 27, 2026?     $2,341.19      $32.80
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by January 23, 2026?    $24,690.53       $6.83
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7         US strikes Iran by February 13, 2026?    $39,241.55  $-1,143.03
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by February 1, 2026?     $5,660.10  $-1,307.31
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by February 3, 2026?     $5,147.50  $-2,115.65
+0xFc2F4f50ce2F6 0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7          US strikes Iran by January 30, 2026?    $45,932.86  $-2,134.41
+            Car 0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b  US military action against Iran by Saturday?    $26,305.52  $19,753.41
+            Car 0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b  US military action against Iran before July?   $151,976.54  $12,591.91
+            Car 0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b    US military action against Iran by Monday?    $20,218.32  $11,580.35
+            Car 0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b  US military action against Iran before July?   $167,707.49  $10,755.82
+            Car 0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b Khamenei out as Supreme Leader of Iran in 202   $126,031.40  $10,082.05
+            Car 0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b        Another Iran strike on Israel in 2024?   $115,046.10   $8,490.35
+            Car 0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b Israel strike on Iranian nuclear facility in    $146,780.28   $7,806.18
+            Car 0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b         Israel x Iran ceasefire before July?    $682,492.48   $7,372.48
+            Car 0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b         Will the Iranian regime fall in 2025?   $110,272.73   $7,170.59
+         Arbguy 0x53e55bc7cb3d67ad177c023ce891ad076a9d6177  US military action against Iran before July?    $54,033.97  $30,309.88
+           THor 0xbed57208198560188d5199cb3cde969551f9f818         US strikes Iran by February 13, 2026?     $3,445.33     $318.11
+           THor 0xbed57208198560188d5199cb3cde969551f9f818          US strikes Iran by February 6, 2026?     $2,218.93     $154.87
+           THor 0xbed57208198560188d5199cb3cde969551f9f818         US strikes Iran by February 28, 2026?     $3,845.80      $23.53
+ ChewbacaOrDead 0xab062ab4f68f43f51367f299c721d71bfba9689b            US strikes Iran by March 31, 2026?     $6,103.93     $541.24
+ ChewbacaOrDead 0xab062ab4f68f43f51367f299c721d71bfba9689b          US strikes Iran by January 31, 2026?     $6,645.14  $-3,930.37
+ ChewbacaOrDead 0xab062ab4f68f43f51367f299c721d71bfba9689b Khamenei out as Supreme Leader of Iran by Jan    $14,915.25  $-8,955.22
+       comon119 0xc3c3b3ef304ddbea39fa2246e683a71da5d0eec8 Israel strike on Iranian nuclear facility in     $57,298.51 $112,444.88
+     Snow-White 0xa81eefec9c08fa157d855f1ac5caf8feab1903dc Will the US not strike Iran by January 31, 20    $23,997.42   $9,628.03
+     Snow-White 0xa81eefec9c08fa157d855f1ac5caf8feab1903dc          US strikes Iran by January 26, 2026?    $22,292.94   $4,472.42
+     Snow-White 0xa81eefec9c08fa157d855f1ac5caf8feab1903dc          US strikes Iran by January 31, 2026?    $29,448.34   $2,694.64
+   isthisakelev 0xc7ab50141dee19f32a66545683f92b5948681dc3          US strikes Iran by January 29, 2026?     $2,121.80     $172.48
+           surf 0xfd2b117412a698f322b0cd18d6827dad262b8e50 Khamenei out as Supreme Leader of Iran by Jan   $150,565.40  $41,355.68
+        betwick 0xc851cd9bee7d262afd78674f861f9f576a12cd2a          US strikes Iran by January 31, 2026?    $89,907.47  $59,864.10
+        betwick 0xc851cd9bee7d262afd78674f861f9f576a12cd2a      Israel strikes Iran by January 31, 2026?    $87,016.36  $17,110.23
+        betwick 0xc851cd9bee7d262afd78674f861f9f576a12cd2a              Iran strike on Israel by Friday?    $29,073.94  $12,840.66
+        betwick 0xc851cd9bee7d262afd78674f861f9f576a12cd2a Will US or Israel strike Iran by January 31,     $15,917.21  $10,906.95
+        betwick 0xc851cd9bee7d262afd78674f861f9f576a12cd2a Khamenei out as Supreme Leader of Iran in 202    $60,445.33   $9,296.50
+        betwick 0xc851cd9bee7d262afd78674f861f9f576a12cd2a          US strikes Iran by January 16, 2026?     $8,043.51   $8,997.22
+           echk 0x8fd47efefbbd8fe7ea2e865eac85309c806eaba5 Khamenei out as Supreme Leader of Iran by Jan     $2,995.84    $-294.99
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e      Israel strikes Iran by January 31, 2026?   $220,637.67  $29,440.68
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e Will US or Israel strike Iran by January 31,     $17,563.55  $18,535.78
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e          US strikes Iran by January 31, 2026?   $282,155.55  $16,122.18
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e          US strikes Iran by January 31, 2026?     $9,615.61   $7,948.31
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e Khamenei out as Supreme Leader of Iran by Jan   $690,663.58   $5,831.69
+   chungguskhan 0x7744bfd749a70020d16a1fcbac1d064761c9999e Khamenei out as Supreme Leader of Iran by Mar     $5,199.99   $4,799.99
+     Peladovich 0x007cdc17be76dc2f3274daa1f9c5438c8abd82fd Khamenei out as Supreme Leader of Iran by Jan     $3,589.91     $100.97
+        lknxt95 0x28145053fb3b2838b06004569668b305127a68db Khamenei out as Supreme Leader of Iran by Mar     $3,653.70     $166.08
+        lknxt95 0x28145053fb3b2838b06004569668b305127a68db      Israel strikes Iran by January 31, 2026?     $3,364.82      $97.66
+        lknxt95 0x28145053fb3b2838b06004569668b305127a68db          US strikes Iran by January 16, 2026?     $2,623.62      $73.69
+        lknxt95 0x28145053fb3b2838b06004569668b305127a68db          US strikes Iran by January 31, 2026?     $2,356.57      $44.81
+      MossadOps 0x00b745ac9b2d03c29bf7e87f5e600984bf5acfa0  US military action against Iran before July?    $11,102.47   $2,618.86
+      MossadOps 0x00b745ac9b2d03c29bf7e87f5e600984bf5acfa0              Iran strike on Israel by Friday?     $3,020.46     $930.73
+BuhBYE-off2Cook 0x663ce53cb3331871e5078eec63b865280e0e56e1 Will the US next strike Iran on January 24, 2    $19,183.67     $497.69
+BuhBYE-off2Cook 0x663ce53cb3331871e5078eec63b865280e0e56e1 Will the US next strike Iran on January 25, 2     $6,441.66     $244.07
+0x3e0045F5C1DE3 0x3e0045f5c1de3b01b981d424691b4ee7e0e5b8c9      Israel strikes Iran by January 31, 2026?     $3,204.99      $-3.35
+SupremeLeader12 0x7e7aaea963310d34918f90b2ad81eb5644bb565d      Israel strikes Iran by January 31, 2026?     $2,006.89     $113.11
+      emulator2 0x3252064e150fd5f059fe5033311e38eb68a48588          US strikes Iran by January 31, 2026?     $2,122.32    $-135.54
+          Kavim 0x2d4e90768c7ae9661acca6b16e605eba3e70edb0  US military action against Iran before July?    $10,159.21   $9,028.65
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by January 31, 2026?    $23,602.73   $4,266.63
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a Will the US not strike Iran by January 31, 20    $86,380.19   $4,048.75
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by January 14, 2026?    $14,569.78   $2,792.72
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by January 11, 2026?    $32,952.18     $942.65
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by January 13, 2026?    $46,882.86     $883.72
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a           US forces enter Iran by January 31?     $7,130.77     $399.50
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by February 3, 2026?     $6,213.96     $374.77
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by February 4, 2026?     $7,137.09     $285.77
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by February 1, 2026?     $7,828.01     $224.50
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a         Will Khamenei leave Iran by March 31?     $2,881.40     $174.62
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by February 2, 2026?     $5,848.38     $173.74
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by January 11, 2026?     $8,204.38     $170.94
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a         US strikes Iran by February 28, 2026?     $6,099.54     $160.65
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by January 26, 2026?    $16,702.28     $151.73
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a Will US or Israel strike Iran by January 12,      $4,934.52     $110.91
+     ColdMarble 0xbb39ba863319281427a482c8714ffdf69cb7ee8a          US strikes Iran by January 23, 2026?     $6,433.01      $91.95
+         dmgmpm 0x11d5fea1b7551b18eba7f9d7f18535c9177c1b17 Khamenei out as Supreme Leader of Iran by Feb     $3,126.99     $-24.85
+         dmgmpm 0x11d5fea1b7551b18eba7f9d7f18535c9177c1b17 Khamenei out as Supreme Leader of Iran by Mar     $2,889.25    $-352.83
+         dmgmpm 0x11d5fea1b7551b18eba7f9d7f18535c9177c1b17          US strikes Iran by January 31, 2026?     $3,583.27  $-1,887.89
+       Googlers 0x6f643fc75db783c42479f50fca42c5ab541fa2e0          US strikes Iran by January 31, 2026?     $2,540.67  $-1,895.38
+         TronOG 0x77c344e1715c35d1424881c14e5a9f6911dd00c8 Will USD reach 1.5M Iranian rials by January      $4,222.73     $186.84
+         TronOG 0x77c344e1715c35d1424881c14e5a9f6911dd00c8 Will France, UK or Germany strike Iran by Jan     $9,018.43     $147.59
+ basedbasedmoma 0x6b44cdccdc280e6d0be71782f0772a6bf4b2be1e          US strikes Iran by January 31, 2026?     $7,328.13     $498.51
+ basedbasedmoma 0x6b44cdccdc280e6d0be71782f0772a6bf4b2be1e          US strikes Iran by January 18, 2026?     $4,019.21     $230.64
+ basedbasedmoma 0x6b44cdccdc280e6d0be71782f0772a6bf4b2be1e             US strikes Iran by June 30, 2026?     $4,803.38     $184.62
+ basedbasedmoma 0x6b44cdccdc280e6d0be71782f0772a6bf4b2be1e            US strikes Iran by March 31, 2026?     $4,085.07      $98.76
+     strideralt 0x712fb78dbc400b8da1979c93e555eeae00e565cf          US strikes Iran by January 26, 2026?     $3,280.00     $720.00
+          flook 0x548bcd24d5926761bbbfd98d4950d5b7066e8390          US strikes Iran by January 31, 2026?     $8,089.56   $1,060.64
+          flook 0x548bcd24d5926761bbbfd98d4950d5b7066e8390          US strikes Iran by January 26, 2026?     $2,228.79     $207.81
+          flook 0x548bcd24d5926761bbbfd98d4950d5b7066e8390          US strikes Iran by February 1, 2026?     $4,896.17     $149.27
+          flook 0x548bcd24d5926761bbbfd98d4950d5b7066e8390          US strikes Iran by February 2, 2026?     $2,829.99     $137.01
+          flook 0x548bcd24d5926761bbbfd98d4950d5b7066e8390          US strikes Iran by January 30, 2026?     $2,296.69      $73.73
+         Vyrgyl 0xf5fbff9abe8db2be11957f4ecce259d076be6eb5          US strikes Iran by January 15, 2026?     $2,300.00     $200.00
+       adaptive 0xf2e201a123e83070297ec73e3447e72962dc2093 Khamenei out as Supreme Leader of Iran in 202     $6,389.36    $-483.56
+     auton-omni 0xfea2050b3b3becb7414a99af4f4138a17607581e          US strikes Iran by January 16, 2026?     $3,741.64      $30.97
+     auton-omni 0xfea2050b3b3becb7414a99af4f4138a17607581e          US strikes Iran by January 31, 2026?     $5,516.59      $23.61
+     auton-omni 0xfea2050b3b3becb7414a99af4f4138a17607581e      Israel strikes Iran by January 31, 2026?     $2,663.19      $14.03
+       GigaToji 0x91ff2b2ab6adb7050297e426242ed1acb6e16c15          US strikes Iran by January 31, 2026?     $6,999.99     $692.32
+         borchi 0xbfb3b7bd96f923fc22ecc8fb416d4dc5d3b24b43          US strikes Iran by January 31, 2026?     $4,149.97     $850.02
+         borchi 0xbfb3b7bd96f923fc22ecc8fb416d4dc5d3b24b43          US strikes Iran by January 13, 2026?     $9,745.23     $729.95
+         borchi 0xbfb3b7bd96f923fc22ecc8fb416d4dc5d3b24b43          US strikes Iran by January 12, 2026?    $12,057.91     $498.53
+          Nomia 0x04d1889a8c7b29f85f856601cde820ae5b2e51af Khamenei out as Supreme Leader of Iran by Jan    $19,830.33     $124.96
+          Nomia 0x04d1889a8c7b29f85f856601cde820ae5b2e51af Will France, UK or Germany strike Iran by Jan    $12,599.90      $32.03
+          Nomia 0x04d1889a8c7b29f85f856601cde820ae5b2e51af     Iran strike on Qatar by January 31, 2026?     $6,993.85      $17.98
+ SnowballHustle 0xe36296a42555b95e95880412387e954d84b0bd00 Will the US not strike Iran by January 31, 20     $7,364.30     $683.97
+        KARACAC 0xbb50fa724ac755197246d950008d6a0564ee7bfc   Internet access restored in Iran by Friday?     $2,231.20     $128.33
+0x387E029dd6d21 0x387e029dd6d213a24854c37fd979181b3e423653 Will the US not strike Iran by January 31, 20     $9,440.47  $-6,751.07
+            pkz 0x49b60d2cda22653ddc8b6ef21bad6d012a7f170c     Iran strike on US military by January 31?     $2,036.71   $1,397.00
+      frosique1 0x91c7f544a6efad9825185c2bca1f1a95cc92b576         Will the Iranian regime fall in 2025?     $4,771.29     $243.38
+      frosique1 0x91c7f544a6efad9825185c2bca1f1a95cc92b576 Khamenei out as Supreme Leader of Iran by Jan     $2,895.91     $120.75
+      frosique1 0x91c7f544a6efad9825185c2bca1f1a95cc92b576 Will France, UK or Germany strike Iran by Jan     $2,788.08      $84.29
+      frosique1 0x91c7f544a6efad9825185c2bca1f1a95cc92b576   Will the Iranian regime fall by January 31?     $3,742.70      $77.53
+     Vincent123 0xd362566464efa05a15a3d7ce3224067564879bc4 Will the US next strike Iran on January 30, 2    $14,637.09      $35.29
+     Vincent123 0xd362566464efa05a15a3d7ce3224067564879bc4 Will the US next strike Iran on January 23, 2    $11,021.04      $31.56
+     Vincent123 0xd362566464efa05a15a3d7ce3224067564879bc4 Will the US next strike Iran on January 31, 2    $19,376.49      $27.37
+     Vincent123 0xd362566464efa05a15a3d7ce3224067564879bc4 Will the US next strike Iran on January 25, 2    $12,844.14      $25.32
+          PX500 0xd6eef76188c7068719ac881460b7431e1ae137a2 Will the US next strike Iran on January 14, 2     $2,852.91      $53.66
+          PX500 0xd6eef76188c7068719ac881460b7431e1ae137a2          US strikes Iran by January 16, 2026?     $3,002.49      $42.72
+          PX500 0xd6eef76188c7068719ac881460b7431e1ae137a2 Will the US next strike Iran on January 31, 2     $3,887.42      $38.45
+          PX500 0xd6eef76188c7068719ac881460b7431e1ae137a2      Israel strikes Iran by January 23, 2026?     $2,133.24      $30.08
+    woshiLimpeh 0x2e4d05beafd81a6e85bc0c6a94820d61ef34f703 Khamenei out as Supreme Leader of Iran by Jun     $7,272.95   $1,727.02
+    woshiLimpeh 0x2e4d05beafd81a6e85bc0c6a94820d61ef34f703  Israel military action against Iran in July?     $4,035.99     $864.01
+       drews888 0xb8b5e38fbda69269e604153500f4a2c4fe3a280c              Iran strike on Israel by Friday?     $5,755.45     $479.54
+       gdebablo 0xd980f290f7c6ac2cb4e3ec06a299b48ea5e35be0         US strikes Iran by February 13, 2026?     $4,973.54   $1,459.00
+       products 0x8575467a6743c81ef0a8d06acc76e99b454a87fe Will the US not strike Iran by January 31, 20     $3,859.34  $10,583.59
+CapybaraMacroRV 0x0c3694fe405d5203dab7eb40182e471ef656a9c1          US strikes Iran by January 31, 2026?     $2,235.21     $271.98
+CapybaraMacroRV 0x0c3694fe405d5203dab7eb40182e471ef656a9c1 Will the US next strike Iran on January 23, 2     $2,930.80      $87.59
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876      Israel strikes Iran by January 31, 2026?   $206,916.11  $28,197.05
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876          US strikes Iran by January 31, 2026?   $941,140.85  $27,810.56
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876      Israel strikes Iran by January 23, 2026?   $174,754.78  $18,144.59
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876 Khamenei out as Supreme Leader of Iran by Jan   $466,871.12  $17,726.79
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876          US strikes Iran by February 1, 2026?   $135,902.08   $9,059.23
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876          US strikes Iran by January 23, 2026?   $412,411.53   $8,032.29
+     SlenderMan 0xab19716584931d81cd9e7763402673a64baa4876          US strikes Iran by January 14, 2026?    $50,017.11   $7,787.29
+          rated 0xa3ad70cf48a2f2b44163e798223c01a2c2536866 Will the US not strike Iran by January 31, 20     $5,302.63   $9,278.89
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9          US strikes Iran by January 23, 2026?   $157,926.80  $17,700.84
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9          US strikes Iran by January 16, 2026?    $70,437.39  $12,124.01
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9          US strikes Iran by January 17, 2026?    $42,095.69  $11,569.42
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9          US strikes Iran by January 31, 2026?    $21,172.56  $11,387.85
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9          US strikes Iran by January 31, 2026?   $105,437.28  $10,338.44
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9          US strikes Iran by January 15, 2026?    $75,729.59  $10,217.54
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9          US strikes Iran by January 18, 2026?    $84,296.60   $9,783.28
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9          US strikes Iran by January 14, 2026?    $23,177.61   $3,540.45
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9 Will the US next strike Iran on January 14, 2    $16,616.75   $3,110.09
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9          US strikes Iran by January 26, 2026?    $11,867.43     $824.80
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9          US strikes Iran by January 13, 2026?    $23,439.59     $671.85
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9                 Will the US strike Iran next?     $2,688.45     $542.83
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9 Will the US next strike Iran on January 15, 2     $8,920.53     $360.41
+       diadjaid 0x784feec38475dc47e63c3a16cbd24b905dab5df9          US strikes Iran by January 12, 2026?     $4,756.06     $143.93
+ dontshowmyname 0x0c97325a81ad05c6b58ae30d12eaaec1b8451b68          US strikes Iran by January 31, 2026?     $4,847.99   $3,070.10
+ dontshowmyname 0x0c97325a81ad05c6b58ae30d12eaaec1b8451b68          US strikes Iran by January 15, 2026?     $2,500.52   $2,038.87
+0xFD979A4934dBd 0xfd979a4934dbde2549df9979991bdbac7d54e190          US strikes Iran by January 14, 2026?     $3,815.67  $-1,501.11
+          brkre 0x5236043273848fdaa852fbd1c1a595bb02f7ab18      Israel strikes Iran by January 31, 2026?     $2,194.01     $304.45
+     Spirit1234 0x5c39b2a8c193c3bd1d7937c17519964f5b7aaaab  US military action against Iran before July?    $10,031.82   $2,079.80
+     Spirit1234 0x5c39b2a8c193c3bd1d7937c17519964f5b7aaaab  US military action against Iran before July?     $2,871.20     $197.22
+     Spirit1234 0x5c39b2a8c193c3bd1d7937c17519964f5b7aaaab          US strikes Iran by January 14, 2026?     $4,307.69      $15.89
+     Spirit1234 0x5c39b2a8c193c3bd1d7937c17519964f5b7aaaab Khamenei out as Supreme Leader of Iran by Jun     $2,740.23  $-1,072.71
+    Glenrockboy 0xfbce02dbc8f29065cbff38ef1da2ce04fa3aa28b   Will the Iranian regime fall by January 31?     $2,359.99  $-1,315.17
+    Glenrockboy 0xfbce02dbc8f29065cbff38ef1da2ce04fa3aa28b          US strikes Iran by January 18, 2026?     $2,847.24  $-2,229.69
+    Glenrockboy 0xfbce02dbc8f29065cbff38ef1da2ce04fa3aa28b          US strikes Iran by January 15, 2026?     $5,186.77  $-3,895.90
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc            Israel strikes Iran by October 31?   $161,282.31   $5,467.73
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc Khamenei out as Supreme Leader of Iran in 202   $101,445.54   $5,176.05
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc Khamenei out as Supreme Leader of Iran by Jan   $314,579.75   $4,890.89
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc   Will the Iranian regime fall by January 31?    $84,072.44   $4,435.10
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc Another US military action against Iran befor    $33,403.33   $1,363.23
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc           Israel strikes Iran by November 30?    $30,758.85     $629.65
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc              Israel strikes Iran before 2026?    $10,913.68     $434.11
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc Will the US next strike Iran on January 16, 2    $41,544.71     $419.64
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc          US strikes Iran by January 31, 2026?   $197,717.40     $388.49
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc          US strikes Iran by January 14, 2026?   $247,739.78     $374.90
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc          US strikes Iran by January 30, 2026?    $77,529.50     $362.12
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc          US strikes Iran by January 13, 2026?    $82,091.65     $272.38
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc      Israel strikes Iran by January 16, 2026?    $41,712.49     $209.65
+       onekey09 0x45b39e1f71e47fd4afe4b988ffad690b644735bc          US strikes Iran by January 24, 2026?    $83,939.60     $161.98
+         ggmggn 0x8a37fe3a49a36de9facd04bd09ee379211f7c99c Khamenei out as Supreme Leader of Iran by Jan     $9,400.00     $600.00
+         ggmggn 0x8a37fe3a49a36de9facd04bd09ee379211f7c99c          US strikes Iran by January 31, 2026?     $4,550.00     $450.00
+         ggmggn 0x8a37fe3a49a36de9facd04bd09ee379211f7c99c          US strikes Iran by February 1, 2026?     $9,574.11     $331.12
+         ggmggn 0x8a37fe3a49a36de9facd04bd09ee379211f7c99c   Will the Iranian regime fall by January 31?     $9,710.00     $290.00
+         ggmggn 0x8a37fe3a49a36de9facd04bd09ee379211f7c99c          US strikes Iran by January 26, 2026?     $5,744.95     $255.02
+         ggmggn 0x8a37fe3a49a36de9facd04bd09ee379211f7c99c          US strikes Iran by January 24, 2026?    $17,588.20     $241.61
+         ggmggn 0x8a37fe3a49a36de9facd04bd09ee379211f7c99c           Will Khamenei leave Iran by Jan 31?     $5,878.35     $238.37
+  just.some.guy 0x96c6740f9b58c5a38c9172147cd6266da06c34a2              Israel strikes Iran before 2026?    $56,434.11  $32,886.61
+  just.some.guy 0x96c6740f9b58c5a38c9172147cd6266da06c34a2 Israel x Iran ceasefire broken by December 31    $24,263.05  $13,812.06
+  just.some.guy 0x96c6740f9b58c5a38c9172147cd6266da06c34a2            Israel strikes Iran by October 31?    $64,844.02  $12,835.33
+  just.some.guy 0x96c6740f9b58c5a38c9172147cd6266da06c34a2         Will the Iranian regime fall in 2025?    $42,303.67   $8,376.19
+  just.some.guy 0x96c6740f9b58c5a38c9172147cd6266da06c34a2 Israel military response against Iran by Frid    $13,928.81   $6,490.17
+  just.some.guy 0x96c6740f9b58c5a38c9172147cd6266da06c34a2 Israel x Iran ceasefire broken by October 31?    $23,839.38   $6,326.26
+  just.some.guy 0x96c6740f9b58c5a38c9172147cd6266da06c34a2 Khamenei out as Supreme Leader of Iran in 202    $36,217.36   $4,726.44
+  just.some.guy 0x96c6740f9b58c5a38c9172147cd6266da06c34a2             US-Iran nuclear deal before July?    $27,472.94   $3,849.11
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Israel military action against Iran before Ju    $19,908.50  $70,798.27
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 31, 2026?   $384,597.68  $59,898.46
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Israel strike on Iranian nuclear facility bef     $3,809.91  $18,190.03
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 23, 2026?   $310,749.47  $16,240.97
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 26, 2026?   $127,817.63  $13,066.74
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37         US strikes Iran by February 28, 2026?    $20,199.95   $7,300.02
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will US or Israel strike Iran by January 31,     $39,366.13   $6,257.67
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 17, 2026?   $124,194.60   $6,223.01
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 16, 2026?   $135,737.04   $5,521.66
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 18, 2026?   $113,808.32   $4,865.26
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 24, 2026?   $122,312.30   $3,672.59
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will US or Israel strike Iran by January 12,     $26,649.57   $3,350.36
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by February 1, 2026?   $194,329.38   $2,950.52
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 25, 2026?    $78,719.68   $2,909.64
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 15, 2026?   $103,498.98   $2,895.42
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37       Israel strikes Iran by January 9, 2026?    $48,162.22   $2,856.16
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37              Israel strikes Iran before 2026?    $18,772.29   $2,642.28
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 29, 2026?    $37,599.92   $2,399.99
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37      Israel strikes Iran by January 16, 2026?    $43,582.50   $2,112.97
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37      Israel strikes Iran by January 13, 2026?    $22,448.39   $1,767.31
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Israel x Iran ceasefire broken by December 31     $9,160.73   $1,744.90
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 28, 2026?    $58,499.76   $1,500.12
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will the US next strike Iran on January 19, 2    $85,083.34   $1,461.73
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will US or Israel strike Iran by January 11,     $21,787.17   $1,457.11
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will the US next strike Iran on January 18, 2    $37,077.25     $890.07
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will US or Israel strike Iran by February 15,     $3,315.01     $683.40
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will the US next strike Iran on January 20, 2    $50,205.75     $667.92
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37      Israel strikes Iran by January 23, 2026?   $130,137.01     $636.97
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will the US next strike Iran on January 25, 2    $29,369.98     $630.00
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will the US next strike Iran on January 22, 2    $29,369.92     $570.00
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37          US strikes Iran by January 27, 2026?    $39,439.95     $560.00
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37   Will the Iranian regime fall by January 31?     $2,998.38     $525.54
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will the US next strike Iran on January 16, 2    $19,639.99     $360.00
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will the US next strike Iran on January 21, 2    $34,488.51     $314.94
+         x88423 0x5fbda3012b33020fd58265779b2836575d8cfb37 Will US or Israel strike Iran by January 10,      $4,754.99     $245.00
+ RememberAmalek 0x6139c42e48cf190e67a0a85d492413b499336b7a             Iran military response by Monday?    $22,989.50   $6,805.24
+ RememberAmalek 0x6139c42e48cf190e67a0a85d492413b499336b7a             Iran military response by Friday?    $12,698.59   $4,688.29
+ RememberAmalek 0x6139c42e48cf190e67a0a85d492413b499336b7a             Iran military response by Friday?     $9,583.38   $4,488.90
+   NiFengFanPan 0xd48a81db62f742c4e42d86dfc23a7ee345366e90          US strikes Iran by January 31, 2026?     $8,899.97   $1,736.69
+     pitbullcnt 0x2b4bc3b013cf17bd156e4c6e84b54d27ce5405bf          US strikes Iran by January 31, 2026?     $7,679.96   $1,320.03
+     pitbullcnt 0x2b4bc3b013cf17bd156e4c6e84b54d27ce5405bf   Will Reza Pahlavi enter Iran by January 31?     $5,626.16     $627.38
+     pitbullcnt 0x2b4bc3b013cf17bd156e4c6e84b54d27ce5405bf   Will the Iranian regime fall by January 31?    $10,047.23     $155.37
+     pitbullcnt 0x2b4bc3b013cf17bd156e4c6e84b54d27ce5405bf          US strikes Iran by January 29, 2026?     $3,843.98     $148.00
+     pitbullcnt 0x2b4bc3b013cf17bd156e4c6e84b54d27ce5405bf     Will the Iranian regime fall before 2027?     $6,012.03  $-1,062.94
+      tunatyler 0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245      Israel strikes Iran by January 31, 2026?    $36,249.31   $5,983.35
+      tunatyler 0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245 Khamenei out as Supreme Leader of Iran by Jan    $13,865.47   $2,247.56
+Sorrymissjackso 0x0cbf16aa2e92760d8cb708b877a95a25f2c84665 Israel strike on Iranian nuclear facility in      $8,190.00     $810.00
+Sorrymissjackso 0x0cbf16aa2e92760d8cb708b877a95a25f2c84665 Israel military action against Iran before Ju     $8,938.99     $777.31
+Sorrymissjackso 0x0cbf16aa2e92760d8cb708b877a95a25f2c84665            Israel strikes Iran by October 31?    $17,942.37     $543.81
+Sorrymissjackso 0x0cbf16aa2e92760d8cb708b877a95a25f2c84665          Israel strikes Iran by September 30?     $6,500.45     $519.91
+Sorrymissjackso 0x0cbf16aa2e92760d8cb708b877a95a25f2c84665 Israel military action against Iran before Ju    $13,790.25      $26.39
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303          US strikes Iran by January 11, 2026?     $4,368.46     $163.69
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303 Israel nuclear weapon use against Iran by Jan    $37,309.88     $153.32
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303 Khamenei out as Supreme Leader of Iran in 202     $7,257.78     $126.96
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303   Will the Iranian regime fall by January 31?    $28,373.69     $100.42
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303          US strikes Iran by January 23, 2026?     $9,354.13      $96.66
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303           Will Khamenei leave Iran by Jan 31?    $24,236.76      $56.24
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303          US strikes Iran by February 1, 2026?    $44,741.03      $55.14
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303          US strikes Iran by January 31, 2026?     $5,429.46      $29.96
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303          US strikes Iran by January 12, 2026?     $5,906.11      $29.76
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303   Will Reza Pahlavi enter Iran by January 31?    $15,479.57      $28.64
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303          US strikes Iran by January 17, 2026?    $12,776.94      $23.37
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303 Will France, UK or Germany strike Iran by Jan     $7,618.96      $22.81
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303 Will the US next strike Iran on January 26, 2    $12,756.83      $12.77
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303          US strikes Iran by January 25, 2026?     $6,250.68      $12.30
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303 Will the US next strike Iran on January 24, 2    $11,792.55      $11.80
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303          US strikes Iran by January 13, 2026?     $4,794.41       $9.55
+        weaklei 0x99dd407b80e45874638d783f54b0d8c097544303          US strikes Iran by January 24, 2026?     $2,155.76       $8.66
+       ondra123 0x662ce90c51d613a2975a536272e477ab7c38bfe7             US-Iran nuclear deal before July?    $20,688.46   $4,279.13
+       ondra123 0x662ce90c51d613a2975a536272e477ab7c38bfe7      Israel strikes Iran by January 31, 2026?    $19,992.36   $3,986.45
+       ondra123 0x662ce90c51d613a2975a536272e477ab7c38bfe7      Iran x Israel conflict ends before July?     $5,955.85   $2,859.44
+       ondra123 0x662ce90c51d613a2975a536272e477ab7c38bfe7  US military action against Iran before July?     $3,104.27   $2,399.26
+       ondra123 0x662ce90c51d613a2975a536272e477ab7c38bfe7          US strikes Iran by January 31, 2026?    $11,102.00   $1,966.00
+       ondra123 0x662ce90c51d613a2975a536272e477ab7c38bfe7 Israel military action against Iran before Ju    $11,444.68     $929.70
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a   Will the Iranian regime fall by January 31?   $183,805.45  $28,708.05
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a Khamenei out as Supreme Leader of Iran by Jan    $52,078.78   $9,920.88
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a      Israel strikes Iran by January 16, 2026?    $40,900.52   $9,567.97
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a          US strikes Iran by January 31, 2026?    $49,750.45   $2,378.97
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a Will US or Israel strike Iran by January 31,     $25,377.05   $2,247.90
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a          US strikes Iran by January 11, 2026?    $19,972.82   $1,530.36
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a           Will Khamenei leave Iran by Jan 31?     $4,466.27   $1,153.06
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a Will Israel or the US target an Iranian oil o     $3,002.52     $650.19
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a Khamenei out as Supreme Leader of Iran by Mar     $3,349.99     $325.47
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a         US strikes Iran by February 28, 2026?    $11,149.95    $-628.06
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a          US strikes Iran by January 16, 2026?     $2,306.39  $-1,111.26
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a        Israel strikes Iran by March 31, 2026?     $9,491.60  $-1,526.33
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a            US strikes Iran by March 31, 2026?     $7,008.88  $-1,653.48
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a         US strikes Iran by February 13, 2026?    $13,724.77  $-1,753.06
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a          US strikes Iran by February 6, 2026?    $13,621.81  $-2,033.73
+just.some.guy.2 0x56ebe2a8eb1b9bccfd3059f981f9c987e45e076a      Israel strikes Iran by January 31, 2026?    $35,262.09  $-2,092.66
+       Kaevarii 0x9bd546c56e66c92fc6d2369432835042d3686428          US strikes Iran by January 26, 2026?     $2,809.91     $225.36
+     YoloNation 0xecefc7da07fa0b130b6ebfbbf669861248f0558a          US strikes Iran by January 31, 2026?    $18,357.76   $2,306.31
+     YoloNation 0xecefc7da07fa0b130b6ebfbbf669861248f0558a      Israel strikes Iran by January 23, 2026?    $12,649.76     $799.12
+     YoloNation 0xecefc7da07fa0b130b6ebfbbf669861248f0558a      Israel strikes Iran by January 31, 2026?     $3,490.15     $714.85
+     YoloNation 0xecefc7da07fa0b130b6ebfbbf669861248f0558a          US strikes Iran by January 29, 2026?     $5,877.99     $194.08
+         invers 0x833d36181f151ddae020bdb2499f702994d0c788      Israel strikes Iran by January 31, 2026?     $3,670.17     $523.88
+         invers 0x833d36181f151ddae020bdb2499f702994d0c788          US strikes Iran by January 11, 2026?     $2,443.81      $62.47
+0xf59Fe344fB8aF 0xf59fe344fb8af90a14bd6f2fe62430e56dc03be9 Israel military action against Iran by Friday     $6,679.11  $37,507.40
+0xf59Fe344fB8aF 0xf59fe344fb8af90a14bd6f2fe62430e56dc03be9              Israel strikes Iran before 2026?    $14,793.19   $9,974.35
+0xf59Fe344fB8aF 0xf59fe344fb8af90a14bd6f2fe62430e56dc03be9 Another Israeli military action against Iran     $24,795.41   $5,312.68
+0xf59Fe344fB8aF 0xf59fe344fb8af90a14bd6f2fe62430e56dc03be9 Israel military strike against Iran in Novemb     $5,799.96   $2,548.76
+0xf59Fe344fB8aF 0xf59fe344fb8af90a14bd6f2fe62430e56dc03be9         Israel strikes Iran before September?     $8,457.79   $1,210.72
+0xf59Fe344fB8aF 0xf59fe344fb8af90a14bd6f2fe62430e56dc03be9               Iran strike on Israel by Nov 8?     $7,274.60   $1,061.04
+0xf59Fe344fB8aF 0xf59fe344fb8af90a14bd6f2fe62430e56dc03be9            Israel strikes Iran before August?     $5,299.86     $890.51
+0xf59Fe344fB8aF 0xf59fe344fb8af90a14bd6f2fe62430e56dc03be9 Israel military action against Iran before Ju     $3,217.22     $617.62
+0xf59Fe344fB8aF 0xf59fe344fb8af90a14bd6f2fe62430e56dc03be9  Israel military action against Iran in July?     $3,937.68     $522.59
+     thejoker96 0x329529e574926056dad6627e9677eef8511270f6          US strikes Iran by January 14, 2026?    $13,131.03   $3,442.96
+     thejoker96 0x329529e574926056dad6627e9677eef8511270f6          US strikes Iran by January 23, 2026?     $7,607.50     $569.52
+     thejoker96 0x329529e574926056dad6627e9677eef8511270f6          US strikes Iran by January 11, 2026?     $2,475.08     $209.90
+0x6637808975ebf 0x6637808975ebf473e1efb5bca5596416c7eece15   Will the Iranian regime fall by January 31?     $4,476.41       $4.13
+     pabrikduit 0x924459f9dbdac960edfc02ac45e0db92df2f4b6e Khamenei out as Supreme Leader of Iran by Jan     $2,829.99     $425.01
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8          US strikes Iran by January 23, 2026?     $2,196.32  $16,554.74
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8          US strikes Iran by January 16, 2026?     $4,218.84  $12,714.56
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8 Will US or Israel strike Iran by January 31,    $109,703.88  $10,164.23
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8 Will US or Israel strike Iran by January 31,      $2,199.49   $3,768.37
+      Tenebrus7 0xa8c63f775ddbbe66b56614191747def3021444e8          US strikes Iran by January 31, 2026?     $6,869.70   $2,709.24
+andromeda-galax 0xd524f59d2915f2c5baeb73ce325985612b012acc          US strikes Iran by January 31, 2026?     $3,890.21     $698.16
+andromeda-galax 0xd524f59d2915f2c5baeb73ce325985612b012acc Will US or Israel strike Iran by January 31,      $2,173.48     $154.48
+    midgaralpha 0x33dd49d595ca9c26dbe02c4830f90334f4d7ef8a          US strikes Iran by January 30, 2026?     $4,874.99      $81.00
+    midgaralpha 0x33dd49d595ca9c26dbe02c4830f90334f4d7ef8a Will Iran close the Strait of Hormuz by Janua     $2,970.00      $30.00
+      domplines 0x34201d8e1954e71d015e2f20f7a4a4421df5300b       Israel strikes Iran by January 9, 2026?     $3,747.04     $226.49
+0xb917bB0c83EF9 0xb917bb0c83ef912e004f4aa41131a6b9775a02c6          US strikes Iran by January 31, 2026?    $21,400.00   $3,600.00
+0xb917bB0c83EF9 0xb917bb0c83ef912e004f4aa41131a6b9775a02c6      Israel strikes Iran by January 23, 2026?    $13,489.40   $1,273.97
+0xb917bB0c83EF9 0xb917bb0c83ef912e004f4aa41131a6b9775a02c6          US strikes Iran by January 23, 2026?    $14,276.80   $1,211.51
+0xb917bB0c83EF9 0xb917bb0c83ef912e004f4aa41131a6b9775a02c6          US strikes Iran by January 16, 2026?    $22,054.93     $945.05
+0xb917bB0c83EF9 0xb917bb0c83ef912e004f4aa41131a6b9775a02c6          US strikes Iran by January 15, 2026?     $8,949.02     $233.75
+0xb917bB0c83EF9 0xb917bb0c83ef912e004f4aa41131a6b9775a02c6          US strikes Iran by January 18, 2026?    $12,287.50     $212.50
+0xb917bB0c83EF9 0xb917bb0c83ef912e004f4aa41131a6b9775a02c6          US strikes Iran by January 17, 2026?    $18,989.49     $172.46
+0xb917bB0c83EF9 0xb917bb0c83ef912e004f4aa41131a6b9775a02c6          US strikes Iran by January 24, 2026?     $4,399.00     $149.93
+0xb917bB0c83EF9 0xb917bb0c83ef912e004f4aa41131a6b9775a02c6 Will the US next strike Iran on January 16, 2     $4,900.00     $100.00
+   aybigspender 0xe3c5cbd76013a90cddd720773ce4ad5ca6d5a0f3  US military action against Iran before July?    $13,699.06  $17,708.37
+   kkkastorides 0x7efa79670ea6fc7b59890d41d48ca5933a2d5b20 Will the US next strike Iran on January 23, 2     $4,471.23     $152.93
+   kkkastorides 0x7efa79670ea6fc7b59890d41d48ca5933a2d5b20 Will the US next strike Iran on January 22, 2     $2,671.00      $48.58
+  capitollights 0xeb2b7e552ffe72a0fddbb9f085efffbb5b1e3e70          US strikes Iran by January 13, 2026?    $10,036.39     $627.08
+  capitollights 0xeb2b7e552ffe72a0fddbb9f085efffbb5b1e3e70          US strikes Iran by January 23, 2026?     $4,772.79     $-98.75
+  capitollights 0xeb2b7e552ffe72a0fddbb9f085efffbb5b1e3e70          US strikes Iran by January 14, 2026?     $6,297.48    $-213.24
+  capitollights 0xeb2b7e552ffe72a0fddbb9f085efffbb5b1e3e70            US strikes Iran by March 31, 2026?     $2,474.01    $-322.58
+  capitollights 0xeb2b7e552ffe72a0fddbb9f085efffbb5b1e3e70          US strikes Iran by January 16, 2026?    $10,781.29  $-2,198.38
+  capitollights 0xeb2b7e552ffe72a0fddbb9f085efffbb5b1e3e70          US strikes Iran by January 14, 2026?     $6,948.70  $-2,753.20
+  capitollights 0xeb2b7e552ffe72a0fddbb9f085efffbb5b1e3e70          US strikes Iran by January 18, 2026?     $8,582.90  $-4,449.73
+      Observer7 0x3f452d25083a94d80c620e51c50a002eb269180b            US strikes Iran by March 31, 2026?     $8,999.99     $-40.74
+ Schwarzerfalke 0xa975f818304c899e4b4dea37b18ac76993b0f137              Iran strike on Israel by Friday?     $3,599.99   $1,862.71
+Justhereforthem 0x5e9eb5db2551daaee173c655e8f424837a0e509c          US strikes Iran by January 16, 2026?     $3,662.07    $-407.22
+Justhereforthem 0x5e9eb5db2551daaee173c655e8f424837a0e509c          US strikes Iran by January 15, 2026?     $3,728.00  $-1,195.88
+       Pompeius 0x6640bd87f6e4b6e8d62457448bd1b3a4711a2202 Khamenei out as Supreme Leader of Iran in 202    $16,834.25   $2,839.16
+       Pompeius 0x6640bd87f6e4b6e8d62457448bd1b3a4711a2202          US strikes Iran by January 31, 2026?    $14,477.96   $1,779.25
+       Pompeius 0x6640bd87f6e4b6e8d62457448bd1b3a4711a2202 Khamenei out as Supreme Leader of Iran by Jan    $46,021.33   $1,349.05
+       Pompeius 0x6640bd87f6e4b6e8d62457448bd1b3a4711a2202         Will the Iranian regime fall in 2025?     $7,118.63   $1,327.12
+       Pompeius 0x6640bd87f6e4b6e8d62457448bd1b3a4711a2202      Israel strikes Iran by January 31, 2026?     $7,348.76     $840.21
+       Pompeius 0x6640bd87f6e4b6e8d62457448bd1b3a4711a2202   Will the Iranian regime fall by January 31?    $10,876.60     $735.01
+       Pompeius 0x6640bd87f6e4b6e8d62457448bd1b3a4711a2202           Will Khamenei leave Iran by Jan 31?     $3,989.99     $510.00
+         jiggly 0x75c723329b1b3b971130cb39af0570facb3eaaae         Will the Iranian regime fall in 2025?     $4,775.00      $35.00
+       Thomas58 0x6fcac84365abab055cf438754ed5a14c78f605bc Khamenei out as Supreme Leader of Iran by Jul     $7,999.99  $-6,554.71
+          RoBro 0xe4846924a7e83a2f33f6af9cd1a3a0d61f55a143 Khamenei out as Supreme Leader of Iran by Jan     $2,588.80    $-231.02
+     Dragontree 0x2c3928af89565c352afe8e2a1b25deed77a056dc          US strikes Iran by January 31, 2026?     $3,149.35   $3,080.44
+     Dragontree 0x2c3928af89565c352afe8e2a1b25deed77a056dc          US strikes Iran by January 14, 2026?     $4,061.70   $1,111.62
+  Extravagance3 0xd10f60b88b8528db901b0fb7aecc07aa820cf12f            US strikes Iran by March 31, 2026?    $11,612.33     $419.26
+  Extravagance3 0xd10f60b88b8528db901b0fb7aecc07aa820cf12f          US strikes Iran by January 16, 2026?     $2,089.25     $-80.22
+  Extravagance3 0xd10f60b88b8528db901b0fb7aecc07aa820cf12f          US strikes Iran by January 31, 2026?     $5,709.47  $-1,579.24
+0xF26B078D12665 0xf26b078d1266591795efb71c31356bc5af347e3e Khamenei out as Supreme Leader of Iran by Mar     $5,520.86    $-282.48
+0xA4FCD7e63e902 0xa4fcd7e63e90203d8121649dd69c7241e32cbdcc Khamenei out as Supreme Leader of Iran by Jun     $2,906.29  $-1,840.45
+0xA4FCD7e63e902 0xa4fcd7e63e90203d8121649dd69c7241e32cbdcc Khamenei out as Supreme Leader of Iran by Jan     $4,951.18  $-3,030.92
+        oscarod 0xede5029f33e5343f7cd7f427ba8a2b99b8697802 Khamenei out as Supreme Leader of Iran by Mar    $22,254.79   $2,140.27
+        oscarod 0xede5029f33e5343f7cd7f427ba8a2b99b8697802          US strikes Iran by January 31, 2026?     $3,481.70      $57.23
+           Mujo 0x6a13a9864a8e53c815cf1adb6026a0f35e3d4593     Will the Iranian regime fall before 2027?     $7,910.54     $287.16
+           Mujo 0x6a13a9864a8e53c815cf1adb6026a0f35e3d4593          US strikes Iran by January 23, 2026?     $3,497.98     $186.02
+           Mujo 0x6a13a9864a8e53c815cf1adb6026a0f35e3d4593             US strikes Iran by June 30, 2026?     $3,523.83     $168.45
+           Mujo 0x6a13a9864a8e53c815cf1adb6026a0f35e3d4593            US strikes Iran by March 31, 2026?     $2,540.99      $97.00
+           Mujo 0x6a13a9864a8e53c815cf1adb6026a0f35e3d4593      Israel strikes Iran by January 31, 2026?     $2,321.38      $60.01
+           Mujo 0x6a13a9864a8e53c815cf1adb6026a0f35e3d4593     Will the Iranian regime fall before 2027?     $7,086.79      $56.91
+          YARIN 0x96085c28a60f3a0c5019b2413a438ab42e81040b   Will the Iranian regime fall by January 31?     $2,478.91  $-2,392.55
+          YARIN 0x96085c28a60f3a0c5019b2413a438ab42e81040b Khamenei out as Supreme Leader of Iran by Jan     $2,836.35  $-2,836.35
+           Porx 0xa0bca9bdd8540da95060ed1fafb78aa03835d428      Iran x Israel conflict ends before July?     $4,547.22     $553.61
+           Porx 0xa0bca9bdd8540da95060ed1fafb78aa03835d428  US military action against Iran before July?     $6,366.04     $382.82
